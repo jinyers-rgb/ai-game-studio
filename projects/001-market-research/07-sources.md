@@ -1,8 +1,9 @@
 # 07. 조사 출처 및 참고 자료
 
-- 버전: v2.0 / 상태: **갱신됨 (Phase 1 최종 문서 반영)** / 조회일: **2026-12-18** (별도 표기 없으면 전부 이 날짜)
-- 변경 이력: v1.0 (Phase 1a, 검색 기반 예비) → **v2.0** 개발팀장 수집 데이터(S24) 반영, S12~S23 추가, 표기 규칙 추가. S1~S11 링크는 변경 없이 유지.
+- 버전: **v3.0 (최종, Phase 3 반영)** / 상태: **최종화 (대표 보고용, 개발팀장 2/2회차 확인 전)** / 조회일: **2026-12-18** (별도 표기 없으면 전부 이 날짜)
+- 변경 이력: v1.0 (Phase 1a, 검색 기반 예비) → v2.0 개발팀장 수집 데이터(S24) 반영, S12~S23 추가, 표기 규칙 추가 → **v3.0** S25(추가 집계 R1~R8), S26~S31(개발팀장 04 출처), 결정 기록 S32, Phase 3 데이터 정정·한계 추가. S1~S24 링크는 변경 없이 유지.
 - 작성: game-designer
+- **Phase 3 신규 웹 검색 없음**: 05·06·00의 새 수치는 전부 기존 출처(S1~S24), 개발팀장 추가 집계(S25), 04 문서(S26~S31)에서 인용하거나 산술한 것이다. 기획자는 Phase 3에서 새로 확인한 외부 사실을 추가하지 않았다.
 
 ## A. 가장 중요한 한계 (먼저 읽을 것)
 1. **WebSearch 출처는 전부 "검색 요약"만 확인했다.** 이번 세션에서 WebFetch로 원문 페이지를 열람한 출처는 **없다**(steampageanalyzer.com 포함 전부 허용 도메인 밖, ENOTFOUND). 따라서 아래 외부 수치는 모두 `[인용-미검증]`이다.
@@ -202,9 +203,46 @@
 - 사양: `research/data-spec-final.md`, 접근성: `research/reddit-access-feasibility.md`(D-004로 사용 안 함)
 - 한계 요약: 리뷰 10건 미만은 0으로 표기됨(L1), 코호트 기간 불일치(L2), 태그 폭 효과(L3), 소급 태그 가능(L4), 현재 정가(L5), SteamSpy 소유자 결측(L6), 층화 표본 n=30(L7), 리뷰≠판매(L8).
 
+## (v3.0 추가) S25. 개발팀장 추가 집계 R1~R8 (저장소 내부, 원자료 기반 [사실-수집]/[사실-산술])
+- `research/data/additional-tables.md` (호출 0, 목록·표본 CSV 읽기만): 0장 리뷰 표기 정의 정정, R1 출시 연도별 코호트, R2 가격대 n, R4 ≥1,000 층 개발사·퍼블리셔(후보 매핑 D=Cozy, E=Detective 대리), R5 리뷰 10~99건 표본(개발사 203건 미보강), R6 태그 폭 효과, R7 집중도 60% 이상 상위 N개 제외, R8 RPG∩Story Rich∩Turn-Based 3중 교집합, R3-b AI 공개 필드 캐시 확인(필드 없음).
+- 보조 CSV: `r1_cohort_by_year.csv`, `r4_ge1000_developers.csv`, `r5_midtier_sample.csv`, `r8_rpg_storyrich_turnbased.csv`(위치: `research/data/`).
+- 정정(기존 문서 유지, 메모 추가): 스토어 검색 리뷰 수 0 = 0~9건(목록 54,672건 중 1~9건 0개, SteamSpy 교차 시 표기 0건 표본 760건 중 24.5%가 1~9건 [하한 성격 추정]). `01-market-analysis.md` L8 아래, `02-case-studies.md` 4장 앞에 정정 메모. 03은 영향 없음(긍정%는 리뷰 10건 이상만 사용).
+- 한계: 태그는 수집 시점 상태(소급 가능), 상한 도달 질의는 코호트 기간이 짧음, R1의 2023 대비 2026H1 비교는 연령 효과 포함, R4 후보 매핑은 비타깃 혼입(Detective: GeoGuessr·Contraband Police 등).
+
+## (v3.0 추가) S26~S31. 04 기술 검토 출처 (개발팀장 조회, 2026-12-18, 전부 [인용-2차] 검색 요약, 원문 미열람)
+04-technical-feasibility.md 9장 출처 표를 그대로 옮김. 기획자는 재확인하지 않았다.
+- S26 Steam AI 공개 개정(2026-01): https://www.pcgamer.com/software/ai/steam-updates-ai-disclosure-form-to-specify-that-its-focused-on-ai-generated-content-that-is-consumed-by-players-not-efficiency-tools-used-behind-the-scenes/ , https://www.techpowerup.com/345302/steam-ai-disclosure-gets-clarification-for-ai-in-dev-tools , https://www.notebookcheck.net/Steam-updates-AI-disclosure-form-requiring-developers-to-report-visible-and-in-game-AI-but-not-background-tools.1206103.0.html
+- S27 Steam Direct 등록비·환급($100): https://partner.steamgames.com/doc/gettingstarted/appfee
+- S28 2025 출시작 중 총매출 $1,000 미만 비율(2차): https://respawn.outlookindia.com/gaming/gaming-news/thousands-of-steam-games-fail-to-recoup-100-submission-fee
+- S29 위시리스트 경험칙: https://howtomarketagame.com/2026/06/25/archive-how-many-wishlists-should-i-have-when-i-launch-my-game/ , https://www.gamedeveloper.com/business/steam-the-new-wishlists-to-first-week-sales-expectations
+- S30 현지화 가격: https://allcorrectgames.com/localization-pricing/ , https://www.gamedeveloper.com/programming/how-much-does-game-localization-cost- , https://www.pangea.global/blog/game-localization-cost-budget-planning-and-roi-for-studios/
+- S31 CC0 에셋·미국 저작권청 AI Part 2: https://kenney.nl/support , https://www.copyright.gov/newsnet/2025/1060.html , https://ipwatchdog.com/2025/01/29/part-two-copyright-office-ai-report-says-creative-prompting-doesnt-constitute-authorship/
+
+## (v3.0 추가) S32. 회사 결정·내부 문서
+- `company/decisions.md` D-003(조사 계획 승인, 데이터 접근 (가) 범위), D-004(CSV 커밋, Reddit 미사용).
+- `projects/001-market-research/README.md`(지시서), `research-plan.md`, `research/data/collection-report.md`(11장 정정 주석), `research/data/tables_full.md`(말미 정정).
+
+## 05·06·00에서 쓴 수치의 출처 매핑 (Phase 3)
+| 수치 | 출처 |
+|---|---|
+| ≥100 비율, ≥1000 비율, P90, 상위 1% 점유, 정가 중앙값, $15+ 비중, 긍정% | S24 → 01 4·6장 |
+| 2026H1 ≥100 비율(같은 연령 비교), 연도별 코호트 | S25 R1 |
+| 가격 구간별 n과 ≥100 비율 | S25 R2 |
+| 자체 배급·외부·중견·비인디 비율, 레퍼런스 게임 리뷰·긍정 | S25 R4(r4_ge1000_developers.csv) |
+| 중간층 정가 중앙값 | S25 R5(표본 30건, 개발사 미보강) |
+| 태그 폭 효과(15쌍 중 12쌍, 순위상관 -0.63) | S25 R6 |
+| 상위 N개 제외 재계산, Balatro·Megabonk·Brotato 등 상위 5 | S25 R7 |
+| 3중 교집합 성과 | S25 R8 |
+| 공수·현금·달력·AI 적합·수령액 환산·T5/T10/T20 | 04 문서(개발팀장 [추정]) |
+| 사례 매출·개발 기간·팀 규모 | 02 → S8, S19~S21 [인용-2차] |
+| 플레이어 불만·차별화 가설 | 03 → S10~S11, S22 [인용-2차, 가설] |
+
 ## 데이터 수집 한계 (종합)
-- 원문 미열람 외부 수치 다수(S1~S23). 유료벽(GameDiscoverCo), 허용 도메인 제한.
+- 원문 미열람 외부 수치 다수(S1~S23, S26~S31). 유료벽(GameDiscoverCo), 허용 도메인 제한. 기획자 WebFetch는 store.steampowered.com·steampageanalyzer.com 등에서 도달 불가(ENOTFOUND).
 - 모바일·콘솔 직접 조사 없음.
-- 4주 후 재수집·AI 공개 필드 확인 미수행(01 문서 7·10장).
-- Reddit 미사용(D-004), Steam 리뷰 본문 미수집.
+- 4주 후 재수집(R3)·AI 공개 필드 확인(R3-b) 미수행(01 문서 7·10장, 06 10장). R5 개발사·퍼블리셔 203건 미보강(대표 승인 대기).
+- Reddit 미사용(D-004), Steam 리뷰 본문 미수집(appreviews 302 차단, 우회하지 않음).
+- 리뷰 0~9건 구간 구분 불가(정정 메모 참고). 리뷰는 판매량이 아니다(L8). 리뷰→판매 환산은 2020년 설문 기반(S15).
+- 개발 공수·현금·수령액 비율은 전부 [추정]이며 이 환경에서 프로토타입으로 보정한 값이 없다(04 9장).
 - 기획자는 게임을 직접 플레이하지 못했다. 플레이 경험 판단은 리뷰·문헌 기반이다.
+- 05의 5점 점수는 모두 [의견]이며 루브릭 경계는 기획자 판단이다(05 2장).
