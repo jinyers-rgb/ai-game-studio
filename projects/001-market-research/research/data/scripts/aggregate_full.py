@@ -128,6 +128,7 @@ for slug in base:
     for s2, t in base.items(): r[s2.replace("g0","").replace("g1","")[:12]] = pc(ids.apply(lambda x: str(t) in x).mean())
     rowsM.append(r)
 out += ["\n## 표 M. 중복 매트릭스 (행 목록 중 상위 7개 태그에 열 태그가 포함된 비율)\n", "열 태그: " + ", ".join(f"{k}={v}" for k, v in base.items()) + ". 상위 7개 태그만 보유하므로 하한 성격.\n", fmt(pd.DataFrame(rowsM)) + "\n" + foot]
+CORRECTION_NOTE = ""  # 정정 주석은 tables_full.md 말미에 수동 추가됨(재생성 시 additional_tables 0장 참조). 재생성하면 사라지므로 note를 다시 붙일 것.
 (DATA/"tables_full.md").write_text("\n".join(out), encoding="utf-8")
 # ---- 덱빌딩 검증
 v = [f"# 덱빌딩 2026 급증 검증 (자동 생성, 기준일 {TODAY})\n", "사양 §4 검증 1~3 수행. 4(4주 후 재수집)는 미수행. 5(외부 교차)는 기획자 몫. 해석 없이 수치만.\n"]
