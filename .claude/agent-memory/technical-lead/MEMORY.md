@@ -26,6 +26,9 @@
 ## 주제별 메모 파일
 - [meeting-1-lessons.md](meeting-1-lessons.md) — 제1회 운영 회의 합의·이견·결정 순서
 
+## 모바일 전환 (D-006, 2026-12-18)
+- 조사 기준이 모바일로 변경. 도구 확인 결과: research/tool-check-mobile-technical-lead.md. 허용 요청: 필수 itunes.apple.com, rss.marketingtools.apple.com(정식 호스트명, applemarketingtools와 다름) / 권장 play.google.com, sensortower.com, appmagic.rocks, www.kocca.kr, support.google.com. 열려 있음: developer.apple.com, developer.android.com. 접근 확인 호출 9/20 사용(재시도 금지). Apple Search API 한도 약 20회/분, 403으로 응답. 다운로드·매출은 공식 경로 없음, Google Play 타 앱 공식 API 없음. 약관 원문은 전부 미확인. 허용 후엔 각 API 5~10회 소량 검증 먼저, 호출 수는 2배 상한으로 사전 보고.
+
 ## 데이터 수집 경로 제약 (2026-12-18 확인)
 - 이 환경은 허용 호스트 프록시 뒤. WebSearch만 동작. steam store/steamspy/steamdb/reddit/api.steampowered는 WebFetch·curl 모두 차단(허용 시 재시도). python3+pandas, jq는 있음. 상세: projects/001-market-research/research/tool-check-technical-lead.md
 
