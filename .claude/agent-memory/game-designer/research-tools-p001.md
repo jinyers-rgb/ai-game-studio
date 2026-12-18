@@ -1,0 +1,8 @@
+# 조사 도구 제약과 Project 001 맥락 (2026-12-18)
+
+- WebSearch: 정상. 요약과 링크 반환, 최신 자료 포함. 일부 분석은 유료벽(GameDiscoverCo).
+- WebFetch: store.steampowered.com, steamdb.info, steamspy.com, vginsights.com, howtomarketagame.com, newsletter.gamediscover.co 모두 ENOTFOUND(세션 허용 도메인 밖). old.reddit.com은 도구 차단. 개발팀장 Bash curl도 프록시 403.
+- 교훈: 호스트 접근은 허용 목록 문제. 한 호스트가 DNS 실패하면 나머지 점검을 늘리지 말 것. 검색 스니펫 수치는 원문 검증 전까지 [미검증].
+- 도구가 없으면 "시장조사 완료"로 보고하지 않고 "예비 조사"로 낮춘다(지시서 7장).
+- Project 001: 조사 계획 `projects/001-market-research/research-plan.md` v1.0 대표 승인 대기. 허용 요청 우선순위: store.steampowered.com > steamspy.com > reddit > howtomarketagame/gamediscover > steamdb. 개발팀장이 Bash/pandas로 수집 가능(Main Claude 중계).
+- 장르 후보 15개(필수 10 + 서바이버라이크, 코지 시뮬, 타워디펜스·오토배틀러, 심리 공포, 자동화 하이브리드). 장르 추천 아직 없음.
