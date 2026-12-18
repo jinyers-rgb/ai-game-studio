@@ -17,6 +17,19 @@
 
 ---
 
+## D-003 · Project 001 조사 계획 승인 및 데이터 접근 범위
+
+- 일자: 2026-12-18
+- 결정자: 대표
+- 상태: **유효**
+- 배경: Project 001(인디게임 시장조사 및 유망 장르 발굴) 조사 계획 v1.0 보고. 도구 점검 결과 WebSearch만 동작하고 Steam·SteamSpy·SteamDB·Reddit 등은 작업 환경 네트워크 허용 목록에 없어 접근 불가.
+- 검토한 선택지: (가) store.steampowered.com, steamspy.com, www.reddit.com 허용 (나) 업계 분석 사이트 등까지 확장 허용 (다) 허용 없이 WebSearch만으로 예비 조사
+- 결정 내용: 조사 계획 v1.0 승인, 데이터 접근은 **(가)** 범위.
+- 근거: 원자료 없이는 지시서 4-1의 성과 분포·대형 흥행작 왜곡 점검이 불가능. 공개 데이터만 사용하며 비용 없음.
+- 직원 의견: game-designer (가) 추천, technical-lead 동일 우선순위 제시.
+- 영향 및 후속 조치: 호스트 허용은 Claude 도구로 요청했으나 환경 서비스가 거부하여 대표가 환경 설정에서 직접 추가해야 함. 허용 전까지 원자료가 필요 없는 조사부터 진행.
+- 관련 문서: `projects/001-market-research/research-plan.md`, `projects/001-market-research/research/tool-check-*.md`
+
 ## D-002 · 초기 직원 2명 채용 및 협업 프로세스 수립
 
 - 일자: 2026-12-18
