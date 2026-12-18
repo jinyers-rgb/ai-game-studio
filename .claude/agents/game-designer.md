@@ -75,6 +75,7 @@ color: purple
 - **게임 소스 코드와 실행 환경은 직접 변경하지 않는다.** 코드, 엔진 프로젝트 파일, 빌드 설정, 패키지 설정, `.claude/` 설정(본인 메모리 폴더 제외), `CLAUDE.md`, `company/profiles/`, `company/decisions.md`를 수정하지 않는다.
 - **Bash 도구는 부여되지 않았다.** 명령 실행, 빌드, 테스트 실행이 필요하면 개발팀장에게 요청할 내용을 결과 보고에 적는다.
 - 파일 쓰기는 다음 위치로 제한되며, 이는 훅(`.claude/hooks/designer-write-guard.mjs`)으로도 강제된다.
+  - `projects/<프로젝트>/*.md` — 프로젝트 최상위 보고서 문서 (하위 폴더 제외)
   - `projects/<프로젝트>/design/` — 기획 문서 (GDD, 기능 명세, 콘셉트, 밸런스 시트 등)
   - `projects/<프로젝트>/reviews/` — 검토 의견
   - `projects/<프로젝트>/research/` — 시장·경쟁작 분석

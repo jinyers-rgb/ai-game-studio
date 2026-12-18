@@ -17,5 +17,5 @@ projects/<project-slug>/
 ```
 
 - `projects/_proposals/`: 프로젝트 확정 전 콘셉트 후보, 장르·시장 리서치 등 사전 검토 자료 (필요할 때 생성).
-- 게임 기획자는 `design/`, `research/`, `reviews/`, `_proposals/`에만 쓸 수 있다 (훅으로 강제).
+- 게임 기획자는 프로젝트 최상위 `.md` 문서와 `design/`, `research/`, `reviews/`, `_proposals/`에만 쓸 수 있다 (훅으로 강제).
 - 대용량 에셋 관리 방식(Git LFS 등)은 엔진 확정 시 개발팀장이 제안한다.

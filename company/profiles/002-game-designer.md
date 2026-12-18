@@ -57,7 +57,7 @@
 | Agent (하위 에이전트 호출) | ❌ | Subagent는 다른 Subagent를 호출할 수 없음 |
 
 **쓰기 범위 제한** (PreToolUse 훅 `.claude/hooks/designer-write-guard.mjs`로 강제):
-- `projects/<프로젝트>/design/`, `projects/<프로젝트>/reviews/`, `projects/<프로젝트>/research/`
+- `projects/<프로젝트>/*.md`(최상위 문서), `projects/<프로젝트>/design/`, `projects/<프로젝트>/reviews/`, `projects/<프로젝트>/research/`
 - `projects/_proposals/`, `meetings/`, `work-logs/game-designer/`, `.claude/agent-memory/game-designer/`
 - 그 외(소스 코드, 실행 환경, `.claude/` 설정, `CLAUDE.md`, `company/`)는 쓰기 차단
 

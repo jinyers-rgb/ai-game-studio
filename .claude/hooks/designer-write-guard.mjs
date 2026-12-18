@@ -10,6 +10,7 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 
 const ALLOWED = [
+  /^projects\/[^/]+\/[^/]+\.md$/, // top-level project docs (e.g. reports) — not code
   /^projects\/[^/]+\/design\//,
   /^projects\/[^/]+\/reviews\//,
   /^projects\/[^/]+\/research\//,
@@ -46,7 +47,7 @@ if (ALLOWED.some((re) => re.test(rel))) process.exit(0);
 
 console.error(
   `차단됨: 게임 기획자는 '${rel}'을(를) 수정할 수 없습니다.\n` +
-  "허용 위치: projects/<프로젝트>/{design,reviews,research}/, projects/_proposals/, meetings/, " +
+  "허용 위치: projects/<프로젝트>/*.md(최상위 문서), projects/<프로젝트>/{design,reviews,research}/, projects/_proposals/, meetings/, " +
   "work-logs/game-designer/, .claude/agent-memory/game-designer/\n" +
   "범위 밖 변경이 필요하면 결과 보고에 변경 제안으로 적어 주세요."
 );

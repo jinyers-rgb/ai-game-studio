@@ -25,3 +25,6 @@
 
 ## 주제별 메모 파일
 - [meeting-1-lessons.md](meeting-1-lessons.md) — 제1회 운영 회의 합의·이견·결정 순서
+
+## 데이터 수집 경로 제약 (2026-12-18 확인)
+- 이 환경은 허용 호스트 프록시 뒤. WebSearch만 동작. steam store/steamspy/steamdb/reddit/api.steampowered는 WebFetch·curl 모두 차단(허용 시 재시도). python3+pandas, jq는 있음. 상세: projects/001-market-research/research/tool-check-technical-lead.md
