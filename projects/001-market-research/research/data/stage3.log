@@ -1,0 +1,15 @@
+g01_rpg_x_storyrich strata {'ge1000': 30, '100-999': 30, 'lt100': 40} E 30 P10/P50 0.0 18.5
+g02_rpg_x_turnbasedcombat strata {'ge1000': 30, '100-999': 30, 'lt100': 40} E 30 P10/P50 0.0 10.0
+deckbuilding strata {'ge1000': 30, '100-999': 30, 'lt100': 40} E 30 P10/P50 0.0 0.0
+g04_roguelike strata {'ge1000': 30, '100-999': 30, 'lt100': 40} E 30 P10/P50 0.0 0.0
+g05_management strata {'ge1000': 30, '100-999': 30, 'lt100': 40} E 30 P10/P50 0.0 11.0
+g06_detective strata {'ge1000': 30, '100-999': 30, 'lt100': 40} E 30 P10/P50 0.0 0.0
+g07_narrative strata {'ge1000': 30, '100-999': 30, 'lt100': 40} E 30 P10/P50 0.0 14.0
+visual_novel strata {'ge1000': 30, '100-999': 30, 'lt100': 40} E 30 P10/P50 0.0 14.0
+g09_puzzle strata {'ge1000': 30, '100-999': 30, 'lt100': 40} E 30 P10/P50 0.0 0.0
+g10_idler strata {'ge1000': 30, '100-999': 30, 'lt100': 40} E 30 P10/P50 0.0 0.0
+g11_bullet_heaven strata {'ge1000': 30, '100-999': 30, 'lt100': 40} E 30 P10/P50 0.0 0.0
+g12_cozy strata {'ge1000': 30, '100-999': 30, 'lt100': 40} E 30 P10/P50 0.0 0.0
+g13_tower_defense strata {'ge1000': 30, '100-999': 30, 'lt100': 40} E 30 P10/P50 0.0 0.0
+g14_psychological_horror strata {'ge1000': 30, '100-999': 30, 'lt100': 40} E 30 P10/P50 0.0 11.0
+g15_automation strata {'ge1000': 30, '100-999': 30, 'lt100': 40} E 30 P10/P50 0.0 0.0

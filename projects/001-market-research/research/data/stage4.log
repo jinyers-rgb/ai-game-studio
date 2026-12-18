@@ -1,0 +1,27 @@
+                          query  match    appid       release  review_count_store
+0                  The Operator  exact  1771980  Jul 22, 2024                3757
+1                    Gambonanza  exact  3509230   May 1, 2026                 895
+2                   Minami Lane  exact  2678990  Feb 28, 2024                4556
+3                Queen's Domain  exact  1799840  Oct 30, 2026               12339
+4                      Tangy TD  exact  2245620   Mar 9, 2026                1665
+5                Magic Research  exact  2311680  Mar 22, 2023                 415
+6                 Tiny Terraces  exact  3136330  Jul 31, 2025                1048
+7            Idle Pixel Fantasy  exact  3916620  Sep 22, 2025                 977
+8                   Danchi Days  exact  3107530  Oct 29, 2026                 107
+9                    Mythscroll  exact  3700080  Aug 11, 2025                  23
+10  The Curse of Grimsey Island  exact  1777060  Apr 30, 2024                   0
+11            Dungeons of Edera  exact  1131240  Jun 16, 2022                 983
+12    Cabin Crew Life Simulator  exact  2959610  Feb 19, 2025                 527
+13        Deep Pixel Melancholy  exact  3694190  Jan 19, 2027                   0
+14          V-Hunter Puzzler DX  exact  2225430  May 15, 2023                  14
+                             list    appid                          name list_release store_release  type  list_price_cents  store_initial_cents
+0           list_g13_auto_battler  2826660                Fightin' Words   2024-06-24  Jun 24, 2024  game               299                  299
+1              list_g04_roguelite  3883580                 Card Conquest   2026-09-25  Sep 25, 2026  game               799                  799
+2  list_g07_storyrich_x_adventure  5070170             Per My Last Email   2026-12-10  Dec 10, 2026  game               599                  599
+3                   list_g02_jrpg  4915190     Kingdom of the Beast: CAT   2026-08-17  Aug 17, 2026  game               899                  899
+4        list_g01_rpg_x_storyrich  2731870                 Ys X: Nordics   2024-10-25  Oct 25, 2024  game              5999                 5999
+5                   list_g12_cozy  5537980                  Cheese Panic   2026-12-01   Dec 1, 2026  game               749                  749
+6             list_g15_automation  2758270            Chaos Hero Village   2024-06-18  Jun 18, 2024  game               599                  599
+7                   list_g12_cozy  4843440  Curious Paws: hidden objects   2026-07-02   Jul 2, 2026  game               299                  299
+8                 list_g09_puzzle  4801800                  Cleanup Crew   2026-06-22  Jun 22, 2026  game               499                  499
+9      list_g07_walking_simulator  3595010        Placid Plastic Duck VR   2025-05-09   May 9, 2025  game               799                  799

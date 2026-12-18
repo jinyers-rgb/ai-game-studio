@@ -1,0 +1,22 @@
+{'slug': 'g01_rpg_x_storyrich', 'tags': '122,1742', 'total_count': 6770, 'future_dated': 0, 'y2021': 616, 'y2022': 613, 'y2023': 749, 'y2024': 917, 'y2025': 1028, 'y2026': 1449}
+{'slug': 'g02_rpg_x_turnbasedcombat', 'tags': '122,4325', 'total_count': 3981, 'future_dated': 0, 'y2021': 366, 'y2022': 383, 'y2023': 442, 'y2024': 508, 'y2025': 600, 'y2026': 987}
+{'slug': 'deckbuilding', 'tags': '32322', 'total_count': 3528, 'future_dated': 0, 'y2021': 124, 'y2022': 191, 'y2023': 293, 'y2024': 464, 'y2025': 664, 'y2026': 1613}
+{'slug': 'g03_roguelike_deckbuilder', 'tags': '1091588', 'total_count': 1246, 'future_dated': 0, 'y2021': 33, 'y2022': 47, 'y2023': 83, 'y2024': 141, 'y2025': 225, 'y2026': 666}
+{'slug': 'g04_roguelike', 'tags': '1716', 'total_count': 10242, 'future_dated': 0, 'y2021': 416, 'y2022': 623, 'y2023': 996, 'y2024': 1500, 'y2025': 1871, 'y2026': 3767}
+{'slug': 'g04_roguelite', 'tags': '3959', 'total_count': 9997, 'future_dated': 0, 'y2023': 896, 'y2024': 1332, 'y2025': 1736, 'y2026': 4021}
+{'slug': 'g05_management', 'tags': '12472', 'total_count': 8971, 'future_dated': 0, 'y2021': 501, 'y2022': 544, 'y2023': 666, 'y2024': 920, 'y2025': 1452, 'y2026': 3636}
+{'slug': 'g05_simulation', 'tags': '599', 'total_count': 31538, 'future_dated': 0, 'y2023': 2492, 'y2024': 3511, 'y2025': 4439, 'y2026': 9509}
+{'slug': 'g06_detective', 'tags': '5613', 'total_count': 3614, 'future_dated': 0, 'y2021': 313, 'y2022': 311, 'y2023': 413, 'y2024': 538, 'y2025': 566, 'y2026': 897}
+{'slug': 'g06_mystery', 'tags': '5716', 'total_count': 11391, 'future_dated': 0, 'y2023': 1176, 'y2024': 1689, 'y2025': 2079, 'y2026': 2975}
+{'slug': 'g07_narrative', 'tags': '7702', 'total_count': 1192, 'future_dated': 0, 'y2021': 73, 'y2022': 80, 'y2023': 101, 'y2024': 134, 'y2025': 201, 'y2026': 512}
+{'slug': 'g07_storyrich_x_adventure', 'tags': '1742,21', 'total_count': 14923, 'future_dated': 0, 'y2023': 1511, 'y2024': 1943, 'y2025': 2311, 'y2026': 3111}
+{'slug': 'visual_novel', 'tags': '3799', 'total_count': 9327, 'future_dated': 0, 'y2021': 693, 'y2022': 840, 'y2023': 959, 'y2024': 1216, 'y2025': 1452, 'y2026': 2021}
+{'slug': 'g09_puzzle', 'tags': '1664', 'total_count': 26621, 'future_dated': 0, 'y2021': 2242, 'y2022': 2255, 'y2023': 2528, 'y2024': 3547, 'y2025': 3948, 'y2026': 5894}
+{'slug': 'g10_idler', 'tags': '615955', 'total_count': 5404, 'future_dated': 0, 'y2021': 243, 'y2022': 266, 'y2023': 323, 'y2024': 563, 'y2025': 940, 'y2026': 2862}
+{'slug': 'g11_bullet_heaven', 'tags': '723991', 'total_count': 1025, 'future_dated': 0, 'y2021': 3, 'y2022': 18, 'y2023': 51, 'y2024': 81, 'y2025': 117, 'y2026': 740}
+{'slug': 'g12_cozy', 'tags': '97376', 'total_count': 4503, 'future_dated': 0, 'y2021': 57, 'y2022': 117, 'y2023': 197, 'y2024': 426, 'y2025': 689, 'y2026': 2906}
+{'slug': 'g13_tower_defense', 'tags': '1645', 'total_count': 3726, 'future_dated': 0, 'y2021': 206, 'y2022': 236, 'y2023': 336, 'y2024': 527, 'y2025': 547, 'y2026': 1182}
+{'slug': 'g14_psychological_horror', 'tags': '1721', 'total_count': 10797, 'future_dated': 0, 'y2021': 591, 'y2022': 770, 'y2023': 949, 'y2024': 1757, 'y2025': 2099, 'y2026': 2820}
+{'slug': 'g15_automation', 'tags': '255534', 'total_count': 2867, 'future_dated': 0, 'y2021': 119, 'y2022': 145, 'y2023': 170, 'y2024': 294, 'y2025': 443, 'y2026': 1584}
+{'slug': 'ctl_platformer', 'tags': '1625', 'total_count': 13481, 'future_dated': 0, 'y2021': 1317, 'y2022': 1296, 'y2023': 1459, 'y2024': 1825, 'y2025': 1938, 'y2026': 2271}
+{'slug': 'ctl_metroidvania', 'tags': '1628', 'total_count': 1909, 'future_dated': 0, 'y2021': 187, 'y2022': 171, 'y2023': 217, 'y2024': 262, 'y2025': 289, 'y2026': 319}

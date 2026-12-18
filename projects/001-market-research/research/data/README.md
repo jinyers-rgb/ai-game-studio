@@ -13,3 +13,14 @@ python3 aggregate.py                              # -> ../tables_pilot.md
 - 파일: `list_<slug>.csv`(태그 목록 전수), `sample_spy_*.csv`([외부 추정] 소유자), `sample_store_*.csv`(스토어 appdetails), `tables_pilot.md`(집계).
 - 태그 id 확인: `https://store.steampowered.com/tagdata/populartags/english`
 - 주의: 수치의 의미·한계는 `pilot-report.md` 참조.
+
+## 전체 수집(2단계) 재실행 — `collection-report.md` 참조
+```
+cd scripts
+python3 stage1_lists.py          # 37개 질의 목록 -> list_<slug>.csv, meta_lists.json
+python3 stage2_boundaries.py     # 연도 경계 이분 탐색 -> year_counts_boundary.csv
+python3 stage3_samples.py        # 층화 표본 100 + 표 E -> sample_<slug>.csv
+python3 stage4_cases_checks.py   # 표 G, 목록 검수
+python3 aggregate_full.py        # tables_full.md, deckbuilding_verification.md, table_E_lowperf.csv
+```
+- 시범 단계 파일은 `pilot/`로 이동(대체됨). `scripts/aggregate.py`·`collect_search.py`·`sample_details.py`는 시범용(대체됨).

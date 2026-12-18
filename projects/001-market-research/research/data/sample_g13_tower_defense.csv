@@ -1,0 +1,130 @@
+appid,owners_range,spy_positive,spy_negative,developer,publisher,average_forever_min,median_forever_min,spy_tags,stratum,in_table_E,name,release_date,price_list_cents,review_count,positive_pct,top_tagids
+3024040,"0 .. 20,000",0,0,Firefly Studios,Firefly Studios,849,504,,ge1000,False,Stronghold Crusader: Definitive Edition,2025-07-15,1999,3959,91.0,9;4328;3813;4172;220585;1643;1678
+2072560,"0 .. 20,000",0,0,"GANBARION Co., Ltd.",Bandai Namco Entertainment,1183,380,,ge1000,False,DRAGON BALL GEKISHIN SQUADRA,2025-09-09,0,6208,60.0,113;19;1718;3859;1775;4791;4085
+3179730,"0 .. 20,000",384,62,Mantis,"DANGEN Entertainment, Game Source Entertainment",610,610,Rogue-lite;Deckbuilding;Base-Building;Card Battler;Strategy;Turn-Based Tactics;City Builder;Simulation;Card Game;Building,ge1000,False,Deck of Haunts,2025-05-07,1999,1354,84.0,1666;1643;791774;14139;3959;1645;1667
+2346410,"50,000 .. 100,000",1026,139,Yahzj Games,"Yogscast Games, Gamersky Games",492,267,Tower Defense;Strategy;City Builder;Base-Building;Medieval;Action;RTS;Pixel Graphics;Fantasy;Combat,ge1000,False,Border Pioneer,2025-02-06,1499,1709,86.0,1645;9;4328;7332;4172;19;3964
+1465460,"500,000 .. 1,000,000",13858,3262,Jutsu Games,Games Operators,999,520,Strategy;Tower Defense;Outbreak Sim;Zombies;PvE;Singleplayer;Military;Artificial Intelligence;Management;Simulation,ge1000,False,Infection Free Zone,2024-04-11,2499,7445,84.0,9;1645;1100686;1659;6730;4182;4168
+2364580,"0 .. 20,000",0,0,AP Thomson,Fellow Traveller,391,392,,ge1000,False,Titanium Court,2026-04-23,1499,1356,94.0,1710;4136;1665;1645;9;14139;3959
+2055050,"100,000 .. 200,000",1480,177,中子星游戏研究所,OKJOY,161,162,Top-Down Shooter;Mechs;Anime;Gun Customization;Shooter;Singleplayer;Female Protagonist;RTS;Tower Defense;Automation,ge1000,False,Cavalry Girls,2023-10-20,1599,1939,87.0,4637;4821;4085;5765;1774;7208;4182
+2181610,"200,000 .. 500,000",3080,511,9FingerGames,Ravenage Games,471,369,Deckbuilding;Tower Defense;Arcade;Strategy;Card Game;Action;Roguelike Deckbuilder;2D;Bullet Hell;Tactical,ge1000,False,Heretic's Fork,2023-09-13,999,1881,85.0,723991;32322;1645;9;1091588;1666;19
+2849680,"20,000 .. 50,000",779,35,Pixeljam,Pixeljam,0,0,Early Access;Arcade;Shoot 'Em Up;Bullet Hell;Tower Defense;Rogue-lite;Base-Building;Procedural Generation;Dark Comedy;Sci-fi,ge1000,False,Utopia Must Fall,2024-09-09,899,1323,95.0,493;1773;597;3959;1645;42804;4885
+3332600,"0 .. 20,000",0,0,Inkstone Atelier,Inkstone Atelier,334,330,,ge1000,False,Cubic Cosmos,2026-04-28,1299,1005,91.0,1091588;32322;791774;1716;1666;9;1645
+1956040,"100,000 .. 200,000",2169,769,Fury Studios,Raw Fury,413,431,Exploration;Side Scroller;Action RTS;City Builder;Local Co-Op;Colony Sim;Sandbox;Tower Defense;Strategy;2D,ge1000,False,Kingdom Eighties,2023-06-26,1199,1413,77.0,3834;3798;1723;4328;3841;220585;1645
+3767740,"0 .. 20,000",0,0,Tellus Games,Tellus Games,294,272,,ge1000,False,Outhold,2025-12-12,699,1085,86.0,560542;1645;9;4094;12472;1654;597
+4618570,"100,000 .. 200,000",4371,268,zup,Funday Games,404,371,Incremental;Auto Battler;Tower Defense;Creature Collector;Strategy;Gambling;Arcade;Pixel Graphics;Combat;Dark Fantasy,ge1000,False,Booster Pack Heroes,2026-11-10,999,2649,95.0,560542;1084988;1645;916648;9;16250;1773
+2922410,"20,000 .. 50,000",273,62,Dark Point Games,"Dark Point Games, Galaktus",1131,906,Action Roguelike;Bullet Hell;Rogue-lite;Mythology;Singleplayer;Top-Down;Rogue-like;PvE;Action;Arcade,ge1000,False,Achilles: Survivor,2025-07-29,899,1529,81.0,16094;723991;5851;3959;4604;42804;1643
+2707490,"20,000 .. 50,000",597,90,Gius Caminiti,Gius Caminiti,2624,2624,Early Access;Automation;Tower Defense;Strategy;Base-Building;RTS;Resource Management;Rogue-lite;Crafting;Procedural Generation,ge1000,False,Tower Factory,2024-11-07,1499,1268,89.0,255534;1645;9;1676;3959;1716;7332
+2690970,"0 .. 20,000",0,0,房子猫,房子猫,0,0,,ge1000,False,垃圾桶军团,2024-01-23,0,1721,96.0,597;1645;3871;4726;4136;4085;113
+2849080,"500,000 .. 1,000,000",7763,1092,Ironhide Game Studio,Ironhide Game Studio,1031,852,Strategy;Tower Defense;2D;Cartoon;Cartoony;Singleplayer;Fantasy;Dragons;Building;Funny,ge1000,False,Kingdom Rush 5: Alliance TD,2024-07-25,1999,1962,85.0,9;1645;3871;4182;4562;4195;1684
+2400770,"100,000 .. 200,000",941,250,Lunheim Studios,"Goblinz Publishing, Maple Whispering Limited",415,413,Management;Tower Defense;Dungeon Crawler;Fantasy;Strategy;Economy;Simulation;Replay Value;City Builder;Sandbox,ge1000,False,Dungeon Tycoon,2024-09-25,1499,1506,77.0,12472;1645;1720;9;1684;4695;599
+4227400,"0 .. 20,000",0,0,Sineus Games,Sineus Games,288,288,,ge1000,False,Sineus Arena Survivors,2026-06-22,1099,1298,77.0,723991;42804;1716;3843;1685;4885;4236
+2607060,"50,000 .. 100,000",865,37,Stratagem Blue,Stratagem Blue,930,930,Base-Building;Colony Sim;Tower Defense;RTS;Real-Time with Pause;Action RTS;Strategy;Survival;Sandbox;War,ge1000,False,From Glory To Goo,2024-04-02,1199,1911,96.0,493;9;1676;7332;1723;1645;1659
+2934220,"0 .. 20,000",0,0,Ludogram,Raw Fury,289,239,,ge1000,False,Monsters are Coming!,2025-11-20,899,1402,81.0,19;3959;1645;4791;4885;42804;3993
+1197260,"1,000,000 .. 2,000,000",3944,625,Fire Sword Studios,Fire Sword Studios,0,0,Tower Defense;Idler;Strategy;Resource Management;Automation;Action;Minigames;Voxel;Incremental;Base-Building,ge1000,False,The Perfect Tower II,2025-11-30,0,3389,85.0,1645;615955;9;8945;255534;19;8093
+3772810,"0 .. 20,000",0,0,Conradical Games,"Poysky Productions, Level Up Gaming",1752,1752,,ge1000,False,Desktop Defender,2025-11-04,499,1807,92.0,1320952;615955;560542;1084988;1645;597;3964
+5066010,"0 .. 20,000",0,0,Polished Games,Polished Games,371,273,,ge1000,False,Here Comes the Horde,2026-11-16,699,1215,86.0,1084988;560542;1654;1645;3871;1659;4182
+2617400,"50,000 .. 100,000",1253,58,Happy213,Happy213,338,333,Tower Defense;Strategy;Real Time Tactics;Top-Down;2D;Minimalist;Post-apocalyptic;Base-Building;Wargame;Casual,ge1000,False,Minimalist Tower Defense,2024-01-25,499,1909,94.0,1645;9;3813;4791;3871;4094;7332
+2897580,"0 .. 20,000",0,0,Swell Games LLC,Swell Games LLC,7758,437,,ge1000,False,Idle Hero TD - Tower Defense RPG,2024-05-03,0,1512,83.0,493;9;1645;615955;560542;113;1084988
+2245620,"0 .. 20,000",0,0,Cakez,Cakez,301,305,,ge1000,False,Tangy TD,2026-03-09,999,1665,89.0,1645;9;19;4182;1716;3871;4136
+3226530,"50,000 .. 100,000",1539,304,Parallel 45 Games,Parallel 45 Games,1062,932,Tower Defense;Strategy;Base-Building;Rogue-like;RTS;Tactical;Choices Matter;Rogue-lite;Procedural Generation;Resource Management,ge1000,False,Tower Dominion,2025-05-07,1749,2855,86.0,1645;9;7332;1716;1676;1708;3959
+2277320,"200,000 .. 500,000",932,259,Alawar,Alawar,477,395,Tower Defense;Strategy;Rogue-lite;Bullet Hell;Real-Time;Management;Simulation;Action;Top-Down;Exploration,ge1000,False,Necrosmith 2,2024-03-27,799,1337,77.0,1645;9;3959;4161;4885;12472;599
+1485590,"200,000 .. 500,000",1910,1059,AMPLITUDE Studios,AMPLITUDE Studios,861,861,Action;Tower Defense;Dungeon Crawler;Rogue-like;Strategy;Action RPG;Rogue-lite;Action Roguelike;Twin Stick Shooter;Mystery Dungeon,ge1000,False,ENDLESS Dungeon™ - Definitive Edition,2023-10-19,1499,2145,63.0,19;1645;1720;1716;9;4231;3959
+5189160,"0 .. 20,000",0,0,dux,dux,228,228,,100-999,False,We March as One,2026-11-13,999,518,94.0,560542;599;9;1084988;1678;1645;4695
+4185580,"0 .. 20,000",0,0,Norafox Studio,Norafox Studio,0,0,,100-999,False,Signal Zone,2026-04-07,1199,110,78.0,9;1645;7332;8945;3964;3835;5981
+5167550,"0 .. 20,000",0,0,Samharia Studios,Samharia Studios,165,165,,100-999,False,MAR: Millions Are Rising,2026-12-09,799,310,77.0,1645;560542;9;3959;1678;599;4168
+3749130,"0 .. 20,000",0,0,asraworks,Assemble Entertainment,0,0,,100-999,False,Tower Tactics II,2026-10-08,1499,124,95.0,1645;1091588;9;1755;1716;32322;3959
+1570450,"0 .. 20,000",96,27,100Hr Games Inc,"100Hr Games Inc, Gamersky Games",0,0,Tower Defense;FPS;RTS;Sandbox;Building;Futuristic;Military;Shooter;Action;Realistic,100-999,False,Artificial Extinction 2,2026-06-10,1999,123,78.0,1645;1663;1676;3810;1643;4295;4168
+2769780,"0 .. 20,000",0,0,Humanyoyo,Humanyoyo,0,0,,100-999,False,CleanFall,2025-08-08,1999,520,93.0,493;1645;1100689;916648;3810;4026;3835
+2800900,"0 .. 20,000",203,3,"Adriaan de Jongh, Sim Kaart, Matthijs Koster, Franz LaZerte, Professional Panda",Adriaan de Jongh,343,343,Tower Defense;Minimalist;Strategy;Base-Building;PvE;RTS;Nonlinear;Action;Singleplayer;Controller,100-999,False,Rift Riff,2025-05-09,1299,374,94.0,1645;4094;9;7332;6730;1676;6869
+2168080,"0 .. 20,000",0,0,D4 Laboratory,D4 Laboratory,0,0,,100-999,False,Abyss Manager Idle,2026-01-26,0,323,94.0,9;597;16689;599;615955;5652;1645
+2800450,"20,000 .. 50,000",116,72,EY-Studio,EY-Studio,0,0,Open World Survival Craft;Survival;Open World;Online Co-Op;Multiplayer;Building;Crafting;Exploration;Base-Building;Co-op,100-999,False,Planetaries,2024-08-15,1999,215,58.0,1100689;1662;1695;3843;3859;1643;1702
+3689850,"0 .. 20,000",0,0,HaoPlay Limited,HaoPlay Limited,0,0,,100-999,False,Final War: Frozen Defense,2025-05-28,0,128,46.0,9;1645;1676;4172;4684;3959;1716
+1620290,"20,000 .. 50,000",286,116,Thera Bytes GmbH,Aerosoft GmbH,0,0,Colony Sim;Base-Building;Survival;Resource Management;Building;Singleplayer;Management;Simulation;Science;Sandbox,100-999,False,Zombie Cure Lab,2025-05-27,2499,395,65.0,220585;1659;5794;3835;8945;7332;1100686
+3096620,"0 .. 20,000",0,0,Enter the Game Studios,Enter the Game Studios,0,0,,100-999,False,Legacy of Defense - Prologue,2024-08-04,0,605,81.0,1645;9;32322;3959;599;1720;597
+2350020,"0 .. 20,000",227,123,EY-Studio,EY-Studio,0,0,Survival;Base-Building;Crafting;Exploration;Tower Defense;Sandbox;Building;Action;First-Person;Simulation,100-999,False,Start Over,2024-09-27,1499,327,60.0,1662;7332;1702;3834;1645;3810;1643
+3211850,"0 .. 20,000",0,0,Studio 568,Studio 568,369,369,,100-999,False,Calyx,2026-01-29,2499,551,87.0,493;1676;7332;9;3942;12472;1645
+2381740,"100,000 .. 200,000",496,123,Split Second Games,Yogscast Games,172,172,Tower Defense;Cartoony;Rogue-lite;Rogue-like;Strategy;Hex Grid;Procedural Generation;Tactical;RTS;3D,100-999,False,Hexguardian,2024-05-02,1199,627,78.0,1645;4195;3959;1716;9;1717;5125
+3103830,"0 .. 20,000",0,0,Reima Project,Reima Project,0,0,,100-999,False,Quacker Bros : First Heist,2024-07-29,0,103,94.0,113;1645;1716;9;4885;1084988;6730
+2107030,"0 .. 20,000",165,30,Foursaken Media,Foursaken Media,11,11,Action;Base-Building;FPS;Third-Person Shooter;Sandbox;Tower Defense;War;Shooter;Level Editor;3D,100-999,False,Block Fortress 2,2025-04-17,1999,269,82.0,19;7332;1663;3814;3810;1645;1678
+4082900,"0 .. 20,000",0,0,Soy Boy Games,Soy Boy Games,16,16,,100-999,False,castle idler,2026-04-24,399,200,79.0,560542;1645;597;9;1773;12472;599
+2761240,"0 .. 20,000",146,18,Bools,Bools,0,0,Online Co-Op;Tower Defense;Political;Hero Shooter;Action;Dark Humor;PvE;Third-Person Shooter;Perma Death;Funny,100-999,False,Presidents Tower Defense,2024-10-18,0,228,92.0,3843;1645;620519;19;5923;6730;3814
+1973320,"20,000 .. 50,000",123,25,Minicactus Games,Minicactus Games,14,14,Indie;Action Roguelike;Pixel Graphics;Top-Down Shooter;Action;Isometric;Casual;Bullet Hell;Rogue-lite;Singleplayer,100-999,False,Road Defense: Outsiders,2023-05-28,299,164,84.0,42804;597;3964;4637;19;5851;3959
+2424740,"0 .. 20,000",86,40,家里蹲工作室,家里蹲工作室,0,0,Casual;2D;Pixel Graphics;Strategy;Idler;Survival;Tower Defense;Card Game;City Builder;Medieval,100-999,False,希望之城 The City Of Hope,2024-03-04,699,137,65.0,597;3871;3964;615955;9;1662;1645
+3359200,"0 .. 20,000",136,14,Likadev,Likadev,1223,1223,Early Access;Auto Battler;Survival;Tower Defense;Strategy;Clicker;Idler;2D;Top-Down;Time Management,100-999,False,All Aboard! The Train Defense Express,2025-06-26,499,388,85.0,723991;16689;615955;1645;560542;1084988;1662
+3132870,"0 .. 20,000",0,0,Cyber Temple,Cyber Temple Games LLC,0,0,,100-999,False,DarkSwitch,2026-04-09,3499,787,78.0,4328;220585;1643;4695;12472;1662;7332
+4984400,"20,000 .. 50,000",345,5,Everybody House Games,Everybody House Games,338,338,Tower Defense;Word Game;Strategy;Isometric;Stylized;Base-Building;Tactical;Top-Down;Relaxing;Spelling,100-999,False,Towers of Babble,2026-11-10,899,755,98.0,1645;24003;9;5851;4252;7332;1708
+2050510,"0 .. 20,000",388,124,星环游戏,星环游戏,0,0,Tower Defense;2D;Strategy;Casual;Building;RTS;Singleplayer;Cartoon;2D Platformer;Historical,100-999,False,Oriental Dynasty - Silk Road defense war,2023-08-25,599,621,74.0,1645;3871;9;597;1643;1676;4182
+2358050,"0 .. 20,000",0,0,GraalOnline,Toonslab,16,16,,100-999,False,GraalOnline Era,2024-02-16,0,751,66.0,122;176981;1774;3871;5379;4004;3993
+2022930,"0 .. 20,000",295,149,1000 Orks,Team17,415,415,Strategy;Card Game;Card Battler;Deckbuilding;Tower Defense;Battle Royale;PvP;Base-Building;Pixel Graphics;Multiplayer,100-999,False,WARCANA,2024-08-29,1699,445,62.0,9;1666;32322;791774;1645;176981;7332
+603320,"20,000 .. 50,000",500,136,Battlecruiser Games,Valkyrie Initiative,64,64,Tower Defense;Strategy;Singleplayer;2D;Fantasy;Casual;Action;Adventure;Funny;Cartoon,100-999,False,Age of Defense,2024-07-29,1499,637,78.0,1645;9;4182;3871;1684;597;19
+3878090,"0 .. 20,000",149,13,Amrita,Amrita,0,0,Tower Defense;Action Roguelike;Bullet Hell;Bullet Heaven;Rogue-lite;Auto Battler;Pixel Graphics;PvE;Rogue-like;Strategy,100-999,False,Pixel Survivors: Defense,2026-10-13,399,198,92.0,1645;42804;4885;723991;3959;1084988;3964
+5547610,"0 .. 20,000",110,0,Byone Games,Byone Games,0,0,Colony Sim;Base-Building;Survival;Tower Defense;Strategy;Resource Management;Simulation;Time Management;City Builder;Rogue-lite,100-999,False,Survivor Town,2026-11-30,499,110,100.0,220585;7332;1662;1645;9;8945;599
+5517840,"0 .. 20,000",0,0,Antons Temerbekovs,Antons Temerbekovs,0,0,,lt100,False,Breachwall: Network Defense,2026-11-17,999,0,,9;599;1645;5502;1664;1036;16689
+2920330,"0 .. 20,000",0,0,Wanech,Wanech,0,0,,lt100,False,Vice Grill: Synthwave Survival,2024-04-30,299,0,,19;1774;1645;4637;1662;8945;1702
+2482970,"0 .. 20,000",7,0,CeltiCo,CeltiCo,0,0,Tower Defense;Strategy;Rogue-like;Procedural Generation;3D;Minimalist;Rogue-lite;Singleplayer;Colorful;Stylized,lt100,False,packet.Breach(),2025-05-22,1499,0,,1645;9;1716;5125;4191;4094;3959
+3989690,"0 .. 20,000",0,0,"Bitwise Botworks, Inc","Bitwise Botworks, Inc",0,0,,lt100,False,Glorpotron,2026-06-24,1299,0,,1645;9;3959;1685;3841;7481;5125
+2463990,"0 .. 20,000",0,1,Skylon Games,Skylon Games,0,0,Strategy;Tower Defense;Top-Down;2D;Real Time Tactics;Fantasy;Magic;Singleplayer;Pixel Graphics;Choices Matter,lt100,False,Soulker Defense,2023-08-01,499,0,,9;1645;4791;3871;3813;1684;4057
+5079650,"0 .. 20,000",0,0,Igris,Igris,0,0,,lt100,False,Miners Cat Revolution,2026-10-07,399,0,,493;3964;597;9;4182;3871;3993
+3516420,"0 .. 20,000",0,0,Not a Duck,Not a Duck,0,0,,lt100,False,Beyond the Grove,2025-11-04,1499,19,73.0,493;14139;3959;1084988;1645;1702;12472
+2265040,"0 .. 20,000",14,3,MoonlightGames,MoonlightGames,0,0,RPG;Action;Tower Defense;Top-Down;Dark Fantasy;Choices Matter;Indie;Singleplayer,lt100,False,Cracks In Hell,2023-01-17,199,18,83.0,122;19;1645;4791;4604;6426;4182
+2439500,"0 .. 20,000",14,0,CtrlD Studio,CtrlD Studio,0,0,Action;Tower Defense;Top-Down Shooter;Shooter;Strategy;Indie;Singleplayer;PvE;Action RPG;Comic Book,lt100,False,Overhours,2026-11-12,1499,14,100.0,19;1645;4637;1774;9;492;4182
+4677370,"0 .. 20,000",19,1,Aligned Games,ByeolByte,0,0,Idler;Casual;Minimalist;Colorful;Incremental;Mining;Tower Defense;Hand-drawn;Farming Sim;2D,lt100,False,Just Keep Defending And Mining,2026-11-04,399,25,80.0,615955;597;4094;4305;560542;5981;1645
+2976230,"0 .. 20,000",0,0,"SeGuVeGa, https://portafolio-6dp0.onrender.com",SeGuVeGa,0,0,,lt100,False,Escape And Build,2024-07-15,399,0,,19;597;3859;9;3843;3993;1645
+2351160,"20,000 .. 50,000",18,1,WerFEST Software,WerFEST Software,0,0,Military;Arcade;Gun Customization;War;Singleplayer;First-Person;Score Attack;Wargame;Old School;Realistic,lt100,False,AirBorne Sea,2024-09-12,999,20,85.0,4168;1773;5765;1678;4182;3839;5154
+2491880,"0 .. 20,000",1,0,Unmasked Beans Games Studio,Unmasked Beans Games Studio,0,0,Casual;Strategy;Adventure;3D;Top-Down;Singleplayer;Indie;Tower Defense,lt100,False,Simple Tower Defense,2023-08-01,299,0,,597;9;21;4191;4791;4182;492
+4452220,"0 .. 20,000",0,0,"CHARON, STUDIO CHARON, 月桂樹冠","STUDIO CHARON, CHARON, 月桂樹冠",0,0,,lt100,False,Luna Hollow - Dream Eater Defense,2026-03-18,599,35,54.0,1645;3959;4885;42804;620519;3798;5379
+3745020,"0 .. 20,000",0,0,kamen,kamen,0,0,,lt100,False,Swarm Survivor: Endless Siege,2026-04-30,499,27,96.0,615955;1645;723991;1320952;560542;4255;3959
+681740,"0 .. 20,000",2,2,Okay Studios,WhisperGames,0,0,Action;Indie;Strategy;Violent;Adventure;RPG;Tower Defense;Top-Down;2D;Singleplayer,lt100,False,Liberator TD,2024-09-18,999,0,,19;492;9;4667;21;122;1645
+2962280,"0 .. 20,000",0,0,Lavega Games,Lavega Games,0,0,,lt100,False,Space Bross,2026-06-02,799,0,,1662;3959;4791;1716;1645;1755;4885
+3864360,"0 .. 20,000",0,0,Soda Duck,Soda Duck,0,0,,lt100,False,Monster Manor,2025-09-03,399,0,,615955;87918;1645;916648;1654;7332;597
+4756070,"0 .. 20,000",0,0,NoxCat Games,NoxCat Games,0,0,,lt100,False,SCROLLBOUND,2026-06-22,299,0,,597;1645;1662;19;3959;3964;4182
+3786810,"0 .. 20,000",0,0,2MGames,2MGames,0,0,,lt100,False,Galactic Siege,2025-11-06,599,0,,9;1645;6730;4191;4057;12472;3942
+3304340,"0 .. 20,000",0,0,JDL,JDL,30,30,,lt100,False,ELARIENNE,2025-08-29,799,94,61.0,5300;1645;9;1084988;3813;597;3859
+4106760,"0 .. 20,000",0,0,dev.sperate,dev.sperate,0,0,,lt100,False,To Save A Planet,2026-07-02,568,0,,1645;1697;492;15045;9;6730;19
+3514820,"0 .. 20,000",0,0,Viron Games,Dark Product,0,0,,lt100,False,Crypt Keeper,2025-07-15,999,20,100.0,9;1645;4328;4195;5851;1684;1708
+4200890,"0 .. 20,000",0,0,louidev,louidev,0,0,,lt100,False,Pachincro,2026-03-28,599,34,38.0,560542;597;19;1773;615955;3871;4182
+4282840,"0 .. 20,000",0,0,Abdullah Furkan Doğan,Abdullah Furkan Doğan,0,0,,lt100,False,Gargantua,2026-08-20,999,0,,4328;1645;1643;9;4845;4695;599
+3744990,"0 .. 20,000",4,0,Gove,Gove,0,0,Wargame;Tower Defense;Strategy;2D;Top-Down;Lore-Rich;Base-Building;Casual;Minimalist;Tactical,lt100,False,Archipelago Luminary,2025-05-29,199,0,,4684;1645;9;3871;4791;3854;7332
+3292520,"0 .. 20,000",1,0,Adam Howell,Adam Howell,0,0,Tower Defense;Grid-Based Movement;Action;Pixel Graphics;Arcade;Top-Down;Building;Strategy;Female Protagonist;Demons,lt100,False,Grandma's In Hell,2025-03-23,299,0,,1645;7569;19;3964;1773;4791;1643
+2246410,"0 .. 20,000",0,0,LiuXiaoFan,LiuXiaoFan,0,0,,lt100,False,MoonBeam,2023-05-23,99,0,,9;1645;1676;3813;4791;1684;5395
+3509150,"0 .. 20,000",0,0,Luke Del Deo,Luke Del Deo,0,0,,lt100,False,Lunar Elixer,2025-04-03,199,0,,492;597;9;19;21;1645;1662
+4207690,"0 .. 20,000",0,0,作っちゃうおじさん/TUKUCHAU-OJISAN,作っちゃうおじさん/TUKUCHAU-OJISAN,0,0,,lt100,False,Dungeon Bomber,2026-06-29,399,31,100.0,3959;1664;32322;14139;1741;492;1645
+2983370,"0 .. 20,000",1,0,NO_BUFF,NO_BUFF,0,0,Strategy;Casual;Simulation;Card Game;Turn-Based Strategy;Tower Defense;Shooter;Point & Click;Board Game;Auto Battler,lt100,False,HeavensSea,2024-09-01,499,0,,9;597;599;1666;1741;1645;1774
+2193110,"0 .. 20,000",0,0,Knight Owl Games,Knight Owl Games,0,0,,lt100,False,Hive and Seek,2025-12-04,0,16,62.0,9;3798;1645;1662;3834;5752;7332
+4738230,"0 .. 20,000",0,0,Hourwisp Studio,Hourwisp Studio,0,0,,lt100,False,The Anchored Hour,2026-07-10,799,0,,9;3959;1645;8945;7332;3964;1708
+2425260,"0 .. 20,000",12,2,LOMS Studio,LOMS Studio,0,0,Simulation;Strategy;Tower Defense;Wargame;Top-Down Shooter;3D;Top-Down;War;Historical;Rome,lt100,False,Roman Conquest: Rise to Power,2024-04-26,499,14,78.0,599;9;1645;4684;4637;4191;4791
+3522130,"0 .. 20,000",0,0,Vyralide,Vyralide,0,0,,lt100,False,Dunthera - Tower Defense,2026-10-22,0,19,73.0,1645;9;19;3813;1708;6730;597
+4959600,"0 .. 20,000",5,0,Catakombs,Catakombs,0,0,Action Roguelike;Rogue-lite;Bullet Heaven;Strategy;Tower Defense;Resource Management;Procedural Generation;Real Time Tactics;Survival;Top-Down,lt100,True,Path to Catakombs,2026-11-09,400,0,,42804;3959;723991;9;1645;8945;5125
+5380410,"0 .. 20,000",3,0,Polina Tingaeva,Polina Tingaeva,0,0,Rogue-lite;Bullet Heaven;Strategy;Tower Defense;Auto Battler;Rogue-like;Survival;Replay Value;Pixel Graphics;Resource Management,lt100,False,Tower Hero Survival,2026-10-31,399,0,,3959;723991;9;1645;1084988;1716;1662
+5011600,"0 .. 20,000",0,0,Lucas,Lucas,0,0,,lt100,False,PRISMBLOOM,2026-08-21,399,0,,597;1084988;1716;1645;4885;3959;3871
+2739930,"0 .. 20,000",8,8,"Makee, Beast Games S. A.",Forever Entertainment S. A.,0,0,Strategy;Adventure;Tower Defense;Clicker;Real Time Tactics;2D;Pixel Graphics;Medieval;RPG;Indie,lt100,False,Rise Eterna War,2024-08-22,999,16,31.0,9;21;1645;560542;3813;3871;3964
+2271940,"0 .. 20,000",0,0,"mumimumi, veryOK",mumimumi,0,0,Cute;Female Protagonist;Action Roguelike;Bullet Hell;Tower Defense;2.5D;Casual;Top-Down Shooter;Arena Shooter;Anime,lt100,False,Hug Survivor,2023-02-07,1299,28,82.0,4726;7208;42804;4885;1645;4975;597
+4307140,"0 .. 20,000",0,0,Ram Games,Ram Games,0,0,,,True,HYPHAE,2026-03-31,899,0,,3959;1645;492;3942;30358;9;493
+5380860,"0 .. 20,000",4,0,Wired Pixels,Wired Pixels,0,0,Action;Casual;Simulation;Action-Adventure;Point & Click;Incremental;2D;Pixel Graphics;Post-apocalyptic;Retro,,True,Last House Standing,2026-10-24,399,0,,19;597;599;4106;1698;560542;3871
+5040610,"0 .. 20,000",2,1,Spyra_Labs,Spyra_Labs,0,0,Desktop Companion;Idler;Auto Battler;Incremental;Tower Defense;Casual;Indie;Space;Relaxing;3D,,True,Moon Swarm,2026-11-12,499,0,,1320952;615955;1084988;560542;1645;597;492
+4228510,"0 .. 20,000",1,0,VitalizeProjects,VitalizeProjects,0,0,Tower Defense;Gothic;Stylized;Minimalist;Shooter;Casual;Fantasy;Perma Death;Rogue-lite;Action,,True,DoDoon,2026-11-04,599,0,,1645;3952;4252;4094;1774;597;1684
+4890070,"0 .. 20,000",0,0,Monochrome Ltd,Monochrome Ltd,0,0,,,True,Deadly Dispatch,2026-08-03,499,0,,9;597;492;1664;1645;3959;1708
+5557980,"0 .. 20,000",1,0,Bruno Heusi,Bruno Heusi,0,0,Strategy;Casual;Auto Battler;Tower Defense;Base-Building;Indie;Pixel Graphics;Resource Management;Cute;Family Friendly,,True,Fortnight Before Christmas,2026-11-30,1999,0,,9;597;1084988;1645;7332;492;3964
+2146050,"0 .. 20,000",2,0,Yurii Selinnyi,Yurii Selinnyi,0,0,Early Access;Tower Defense;Hack and Slash;Destruction;Dark;Strategy;Spectacle fighter;Automation;RTS;Wargame,,True,Savage Turret,2023-09-22,1000,0,,493;1645;1646;5363;4342;9;4777
+3975220,"0 .. 20,000",0,0,KKDM,KKDM,0,0,,,True,Space Tower Defense,2026-03-09,399,0,,9;1676;1645;3813;4791;4191;4252
+2766380,"0 .. 20,000",1,4,Sergey Mezhakov, Sergey Mezhakov,0,0,Strategy;Action;Tower Defense;RTS;Wargame;Action RTS;2D;Cute;Colorful;Atmospheric,,True,Stickman World Battle,2024-03-01,499,0,,9;19;1645;1676;4684;1723;3871
+5397170,"0 .. 20,000",0,0,NhaDev,NhaDev,0,0,,,True,Archer Survivor,2026-10-29,499,0,,42804;3959;1084988;9;1645;13382;19
+4737920,"0 .. 20,000",0,0,Kra Kra Games, MadOctopus,0,0,,,True,Crisis Commander: Strait Of Hormuz,2026-06-03,399,0,,4684;6910;16689;26921;4168;9;3813
+3557110,"0 .. 20,000",0,0,Felipe de Sousa,LF Games Studio,0,0,,,True,Warden of the Crypt,2025-03-24,199,0,,597;21;19;1645;1625;4106;3959
+3966090,"0 .. 20,000",0,0,Shenzhen Yiling Industrial Design Center,Shenzhen Yiling Industrial Design Center,0,0,,,True,The Mushroom Adventrue:Call of Distant Realms,2025-10-27,1799,0,,21;122;4106;4231;1645;5395;3813
+4131480,"0 .. 20,000",0,0,Fronty Games,Fronty Games,0,0,,,True,Gallipoli Trenches: The Forgotten Front WW1,2026-04-18,499,0,,3798;5379;4885;1664;1645;4106;3871
+5103900,"0 .. 20,000",4,0,Cicada Games,Cicada Games,0,0,Strategy;Tower Defense;Rogue-lite;Turn-Based Strategy;Auto Battler;Funny;2D;Dark Humor;Singleplayer;Base-Building,,True,Spooky Land Defenders,2026-10-27,499,0,,9;1645;3959;1741;1084988;4136;3871
+3053750,"0 .. 20,000",3,0,Tarn,Tarn,0,0,Education;Spelling;Typing;Shoot 'Em Up;Tower Defense;Word Game;Trivia;Strategy;PvE;Pixel Graphics,,True,Kana Seito Defense,2024-09-02,499,0,,1036;71389;1674;4255;1645;24003;10437
+2659480,"0 .. 20,000",0,0,McPeppergames,McPeppergames,0,0,,,True,Colony Defense - Tower Defense,2026-04-22,698,0,,1645;9;7332;492;4252;4094;4182
+5330570,"0 .. 20,000",0,0,Pink Banana,Pink Banana,0,0,,,True,Hammer and Hoard,2026-11-12,599,0,,560542;3959;1645;1654;9;8945;597
+5365030,"0 .. 20,000",2,0,Haboon,Haboonworks,0,0,Strategy;Real Time Tactics;Casual;Tower Defense;2D;Choices Matter;Pixel Graphics;Dark Fantasy;Medieval;Indie,,True,Dreadmarch TD,2026-11-02,499,0,,9;3813;597;1645;3871;6426;3964
+2984270,"0 .. 20,000",0,0,Roley Games,Roley Games,0,0,,,True,Cowboys vs Monsters,2024-07-29,399,0,,1645;3959;9;19;4726;597;1659
+2446250,"0 .. 20,000",2,0,Scott Canoni,Doom Labs,0,0,Strategy;Tower Defense;Action RTS;Pixel Graphics;Medieval;Top-Down;Retro;War;2D;Adventure,,True,Guard the Tower!,2024-05-28,999,0,,9;1645;1723;3964;4172;4791;4004
+3960220,"0 .. 20,000",0,0,RationaLess,RationaLess,0,0,,,True,Bloksie (for now),2026-03-06,499,0,,1664;6214;597;3959;1645;4195;1654
+4300410,"0 .. 20,000",0,0,YIN YUAN,YIN YUAN,0,0,,,True,Five Elements Clash Battle,2026-01-26,99,0,,699;1752;5395;1665;8666;4191;1697
+3194970,"0 .. 20,000",2,0,TowerOneGames,TowerOneGames,0,0,Strategy;Tower Defense;2D;Pixel Graphics;Top-Down;Fantasy;Early Access;Singleplayer,,True,Tower One,2026-11-09,199,0,,9;1645;3871;3964;4791;1684;4182
+4155250,"0 .. 20,000",0,0,Mean Bean Games,Mean Bean Games,0,0,,,True,Forces of Nature,2025-12-12,399,0,,19;597;6815;3835;4182;4305;1645
+4612540,"0 .. 20,000",0,0,"SolidSeed Co.,Ltd.","SolidSeed Co.,Ltd.",0,0,,,True,Lone Mining Engineer ,2026-09-29,499,0,,9;5395;1663;1645;1774;492;4191
+3418270,"0 .. 20,000",0,2,Sergey Mezhakov,Sergey Mezhakov,0,0,Casual;Simulation;Strategy;Tower Defense;RTS;Side Scroller;2D;Colorful;Historical;Indie,,True,Stick Ragdoll Battle Simulator,2026-10-30,299,0,,597;599;9;1645;1676;3798;3871
+4367030,"0 .. 20,000",0,0,Part of Void,Part of Void,0,0,,,True,PARTICLE: Into the Void,2026-02-12,499,0,,9;122;1084988;1645;4328;17305;3814
+3402850,"0 .. 20,000",0,0,Pavel Herberger,Pavel Herberger,0,0,,,True,Shape Warzone,2025-07-23,399,0,,9;1645;7332;4791;3871;1662;7569

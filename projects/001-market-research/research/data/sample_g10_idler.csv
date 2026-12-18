@@ -1,0 +1,130 @@
+appid,owners_range,spy_positive,spy_negative,developer,publisher,average_forever_min,median_forever_min,spy_tags,stratum,in_table_E,name,release_date,price_list_cents,review_count,positive_pct,top_tagids
+4529120,"0 .. 20,000",0,0,Starmoon Cat,Starmoon Cat,419,419,,ge1000,False,Alice's Gaze,2026-08-27,399,1106,91.0,560542;615955;3964;597;7208;4604;122
+3525970,"0 .. 20,000",0,0,"Alexandre Declos , Pas Game Studio",Black Lantern Collective,4441,4317,,ge1000,False,Horripilant,2026-02-20,799,2069,91.0,560542;615955;1667;3964;597;1664;1720
+5195600,"100,000 .. 200,000",414,583,ART X GAMES,ART X GAMES,15258,15259,Idler;RPG;Trading;Casual;3D;Colorful;Cute;Crafting;Singleplayer;Free to Play,ge1000,False,QuestAway,2026-10-23,0,1195,48.0,615955;122;4202;597;4191;4305;4726
+1540960,"200,000 .. 500,000",976,411,Aleksandr Golovkin,Aleksandr Golovkin,10271,2310,Idler;Incremental;Free to Play;Casual;Singleplayer;2D;RPG;Comedy;Funny;Puzzle,ge1000,False,Underworld Idle,2023-02-02,0,1387,70.0,615955;560542;113;597;4182;3871;122
+3186040,"0 .. 20,000",0,0,LuzhangGames,LuzhangGames,131,131,,ge1000,False,拖拖拉拉小菲镇,2025-08-29,199,1798,97.0,597;615955;4136;4726;560542;4328;12472
+1910680,"50,000 .. 100,000",1210,117,MarpleGames,MarpleGames,1839,1839,Magic;Casual;Strategy;Resource Management;Idler;Puzzle;Clicker;Minimalist;Indie;Crafting,ge1000,False,Orb of Creation,2026-06-23,1199,2023,84.0,560542;4057;597;9;8945;1664;492
+3402530,"50,000 .. 100,000",1035,109,Vorh Games,Vorh Games,1726,1727,Casual;Simulation;Cats;Relaxing;Cute;Idler;Pixel Graphics;2D;Life Sim;Singleplayer,ge1000,False,Screen Cat,2025-01-06,99,1711,92.0,17894;4726;597;1654;10235;615955;3871
+3882730,"0 .. 20,000",0,0,"Tesseract Studio, Nugem Studio","Tesseract Studio, Nugem Studio",581,582,,ge1000,False,PANOPTYCA : Idle RPG Manager,2025-11-27,0,1575,67.0,615955;17305;113;1646;4094;1084988;10816
+2897580,"0 .. 20,000",0,0,Swell Games LLC,Swell Games LLC,7758,437,,ge1000,False,Idle Hero TD - Tower Defense RPG,2024-05-03,0,1512,83.0,493;9;1645;615955;560542;113;1084988
+4073860,"0 .. 20,000",0,0,"Snickerdoodle Games, Funk Games","Funk Games, Gamersky Games",229,258,,ge1000,False,Sludgineers,2026-08-25,699,1146,91.0,97376;560542;23491;1654;5981;8945;12472
+1091920,"20,000 .. 50,000",1132,75,VaragtP,VaragtP,188,188,Incremental;Idler;Resource Management;Farming Sim;Automation;Collectathon;Farming;Animals;Relaxing;Wholesome,ge1000,False,Plantera 2: Golden Acorn,2023-04-12,499,1207,93.0,560542;615955;8945;87918;255534;5652;4520
+4731620,"0 .. 20,000",0,0,Lavaflame2,Lavaflame2,775,656,,ge1000,False,Fortune Mill,2026-06-02,799,2642,83.0,560542;615955;255534;4695;3964;599;8945
+3929760,"0 .. 20,000",0,0,pochi,pochi,386,398,,ge1000,False,Incredicer,2025-11-27,299,1948,84.0,560542;615955;597;492;9;1654;1773
+4421010,"0 .. 20,000",0,0,Rike Games,Rike Games,293,249,,ge1000,False,Bills Must Be Paid,2026-07-29,699,7801,96.0,560542;3959;4845;16250;9;615955;1654
+4368350,"0 .. 20,000",0,0,Brody Seyranian,Brody Seyranian,6116,6116,,ge1000,False,Silly Linguine Cat Simulator Deluxe Online,2026-03-27,0,5876,98.0,17894;16250;916648;4136;560542;615955;597
+3868320,"0 .. 20,000",0,0,Lost Maxim,Lost Maxim,386,386,,ge1000,False,Forage Wizard,2026-05-05,699,1755,87.0,599;560542;597;1702;1654;3810;8945
+4212480,"0 .. 20,000",0,0,Gravity Game Vision Limited,Gravity Game Vision Limited,55,55,,ge1000,False,Ragnarok: The New World,2026-07-26,0,1364,34.0,21;122;1754;128;1684;4747;19
+2418520,"50,000 .. 100,000",3437,273,Milkstone Studios,Milkstone Studios,3944,1048,Farming Sim;Agriculture;Sandbox;Family Friendly;Life Sim;Cute;Character Customization;Time Management;Fishing;Cooking,ge1000,False,Farm Together 2,2025-05-30,2599,2070,94.0,87918;22602;3810;5350;10235;4726;4747
+1988550,"100,000 .. 200,000",4354,324,SomethingExtra,SomethingExtra,470,446,Casual;Clicker;2D;Arcade;Procedural Generation;Adventure;Indie;Mining;Singleplayer;Retro,ge1000,False,To The Core,2023-08-10,799,3657,92.0,560542;597;3871;1773;5125;21;492
+3218350,"200,000 .. 500,000",2983,163,Games by Malcs,Jagex,10256,7326,Early Access;Idler;RPG;Adventure;Casual;2D;Singleplayer;Moddable;Sequel;Combat,ge1000,False,Melvor Idle 2: A RuneScape Adventure,2026-11-17,1499,2225,95.0,493;615955;122;21;597;3871;4182
+2103530,"0 .. 20,000",0,0,Isam Games,Isam Games,6785,7027,,ge1000,False,Idle Clans,2023-04-07,0,1762,74.0,128;615955;122;1754;560542;597;3859
+3629780,"0 .. 20,000",0,0,SweatyChair,"Playsaurus, UltraPlayers",537,510,,ge1000,False,Tingus Goose,2025-12-01,699,1415,90.0,1721;560542;9;615955;12472;599;597
+4594150,"0 .. 20,000",0,0,Mumpitz Games,Mumpitz Games,206,224,,ge1000,False,"Sir, We Have an Orc Problem",2026-07-28,999,3286,85.0,1645;560542;1678;3959;4168;6730;3968
+2581950,"0 .. 20,000",0,0,Lunheim Studios,"Future Friends Games, Gamersky Games",373,352,,ge1000,False,Tiny Aquarium: Social Fishkeeping,2025-06-23,749,2593,97.0,5652;615955;916648;15564;12472;4695;4004
+3723470,"0 .. 20,000",0,0,LostVolBytes,LostVolBytes,232,232,,ge1000,False,Far Fishing,2025-06-26,299,1171,97.0,15564;560542;1773;597;1654;3834;3964
+2962810,"0 .. 20,000",0,0,Soehnle,TimeLost Gaming,85,44,,ge1000,False,Galaxy Idle Clicker,2025-08-06,0,1239,74.0,113;492;560542;615955;1755;493;8945
+2666510,"500,000 .. 1,000,000",13566,453,Mister Morris Games,Mister Morris Games,3444,991,Idler;Farming Sim;Desktop Companion;Automation;Management;Simulation;Relaxing;Farming;Building;Nature,ge1000,False,Rusty's Retirement,2024-04-26,699,6653,97.0,615955;87918;1320952;255534;12472;599;1654
+2289450,"100,000 .. 200,000",596,141,Cold Hours,Cold Hours,946,608,Idler;Clicker;Mining;Management;Crafting;Pixel Graphics;2D;Resource Management;Simulation;Cute,ge1000,False,Idle Cave Miner,2023-12-07,0,1298,80.0,615955;560542;5981;12472;1702;3964;3871
+4304930,"0 .. 20,000",0,0,Clover Bite,Clover Bite,296,288,,ge1000,False,Chef Knight,2026-06-01,599,1695,95.0,560542;9;597;599;8945;12472;6815
+2905170,"0 .. 20,000",0,0,Barribob,Barribob,77,74,,ge1000,False,Magic Archery,2024-10-04,0,6490,98.0,560542;615955;8945;1684;4695;3871;4305
+2166640,"100,000 .. 200,000",195,19,Stork Game,Stork Game,0,0,Horror;Puzzle;Psychological Horror;Idler;Exploration;Thriller;First-Person;Demons;Alternate History;Logic,100-999,False,Family curse,2023-03-31,699,224,90.0,1667;1664;1721;615955;3834;4064;3839
+3897540,"0 .. 20,000",0,0,SMdG,SMdG,153,153,,100-999,False,Cult Nation,2026-04-15,299,227,87.0,560542;599;9;615955;8945;12472;4695
+4714820,"0 .. 20,000",0,0,ZoomGames Studio,ZoomGames Studio,0,0,,100-999,False,SuperReap,2026-12-01,599,126,84.0,560542;615955;87918;1654;4136;7481;597
+4356400,"0 .. 20,000",0,0,Nautlander,Future Friends Games,968,968,,100-999,False,Greedy Greedy Gnomes,2026-08-12,599,117,71.0,597;560542;615955;122;4342;4695;3964
+5449680,"0 .. 20,000",0,0,Reysher Games,Reysher Games,0,0,,100-999,False,Mini Legends Idle,2026-11-18,0,306,36.0,615955;1320952;560542;4236;122;1084988;1684
+4540820,"0 .. 20,000",0,0,The Fox Knocks,"The Fox Knocks, Gamersky Games",0,0,,100-999,False,Kin and Conquest,2026-08-03,999,203,75.0,560542;615955;723991;3959;5981;4885;4305
+3818160,"0 .. 20,000",0,0,Aiyaha Games,Aiyaha Games,0,0,,100-999,False,奇兽杂货铺,2026-09-24,2499,194,58.0,128;1754;122;597;21;4236;1702
+5457010,"0 .. 20,000",0,0,Deadcat123,DOPAMINE GAMES,2791,2791,,100-999,False,777 HERO ~The One Who Defies Time~,2026-12-17,599,284,95.0,122;615955;6621;3964;560542;492;3968
+4224490,"0 .. 20,000",0,0,GrindWill Labs," GrindWill Interactive, Stay2Busy",0,0,,100-999,False,Internet Cafe 98,2026-11-23,699,280,77.0,560542;615955;4845;12472;4695;4004;3964
+2355250,"0 .. 20,000",67,24,guilemus,guilemus,0,0,Casual;Clicker;Idler;Singleplayer;Economy;2D;Resource Management;Management;Capitalism;Cartoon,100-999,False,Idle Biceps,2023-04-18,399,119,69.0,597;560542;615955;4182;4695;3871;8945
+4386090,"0 .. 20,000",61,47,Studio LEF,Studio LEF,0,0,Incremental;Casual;Minimalist;Idler;Robots;3D;Action;Arcade;Top-Down;Sci-fi,100-999,False,How To Destroy A City,2026-10-30,599,112,58.0,560542;597;615955;4094;5752;4191;19
+5335850,"0 .. 20,000",98,17,Peter,Mirako,0,0,Incremental;Idler;Desktop Companion;Loot;Relaxing;Cute;Action RPG;Female Protagonist;Anime;Pixel Graphics,100-999,False,Idle Abyss Princesses,2026-10-14,599,195,85.0,560542;615955;1320952;4236;1654;4726;4231
+2938850,"0 .. 20,000",95,9,GirlGames,GirlGames,0,0,Casual;Simulation;RPG;Dating Sim;Visual Novel;Puzzle;Idler;FPS;Anime;Cats,100-999,False,Sakura Hime 5,2025-02-28,399,203,93.0,597;599;122;9551;3799;1664;615955
+3702540,"0 .. 20,000",0,0,Loop Forge,"Rogue Duck Interactive, Gamersky Games",0,0,,100-999,False,Between Adventures IDLE,2026-09-08,799,443,70.0,493;9;615955;122;4236;6276;17305
+1771110,"0 .. 20,000",0,0,ARIANO Games GmbH,ARIANO Games GmbH,681,681,,100-999,False,Craftlings,2026-01-15,1999,339,86.0,8945;1643;1664;17337;4004;4328;6691
+2487680,"0 .. 20,000",0,0,"Four Guys, One Burger","Four Guys, One Burger",0,0,,100-999,False,Burger Kombat,2024-08-14,0,157,73.0,597;1773;560542;615955;3871;1702;3920
+3022740,"0 .. 20,000",0,0,Vacantknight,Vacantknight Studios,0,0,,100-999,False,Heart Clicker,2024-06-22,0,177,66.0,560542;615955;4342;1721;1654;4195;4305
+3905630,"0 .. 20,000",0,0,Final Arcade,Final Arcade,0,0,,100-999,False,Tower Lords,2025-11-05,299,103,41.0,560542;615955;9;8945;1684;3871;4305
+3714370,"0 .. 20,000",0,0,Lynkpin Game,Lynkpin Game,501,501,,100-999,False,NoSlack Pets: Lo-Fi Paws,2025-11-03,599,436,96.0,17894;1320952;97376;615955;87;4747;5652
+2547120,"20,000 .. 50,000",122,50,LOSTDING,LOSTDING,0,0,Simulation;Idler;Casual;Word Game;Text-Based;Singleplayer;Mythology;God Game;Clicker;Indie,100-999,False,修炼成仙,2023-09-20,199,196,67.0,599;615955;597;24003;31275;4182;16094
+3987230,"0 .. 20,000",0,0,Sockhouse Studios,Aarimous and Thornity,806,806,,100-999,False,Mining and Dwarves,2026-08-27,699,149,64.0,560542;615955;255534;5981;12472;4535;4695
+2462520,"0 .. 20,000",277,11,"Notovia, Dreamloop Games",Notovia,74,74,Horror;Psychological Horror;Puzzle;Hidden Object;Atmospheric;Mystery;Psychological;Cinematic;Singleplayer;Investigation,100-999,False,I'm on Observation Duty 7,2024-10-22,1199,436,93.0,1667;1721;1664;1738;4166;5716;5186
+5001630,"0 .. 20,000",0,0,"豪意有限公司, OddLemon","豪格集团, MiniSurge",29,29,,100-999,False,Jiahao,2026-09-09,299,271,88.0,1320952;4136;597;87;4747;10235;599
+4135750,"0 .. 20,000",0,0,Quiétude,Quiétude,299,273,,100-999,False,FEED THE QUEEN,2026-05-25,799,627,69.0,9;560542;615955;220585;3871;4726;1654
+3067050,"0 .. 20,000",0,0,Boreal View Studio,Boreal View Studio,0,0,,100-999,False,Pug'llector,2024-07-30,0,103,66.0,3871;599;615955;560542;1637;597;87918
+3067770,"0 .. 20,000",0,0,Komorebi,Komorebi,0,0,,100-999,False,BUTT,2024-07-15,0,168,69.0,113;560542;4726;615955;4182;4747;599
+4353350,"0 .. 20,000",0,0,Simply Artizan,Simply Artizan,0,0,,100-999,False,Meeple Incremental,2026-09-14,599,122,88.0,597;560542;615955;1773;1654;4305;3964
+3187730,"0 .. 20,000",37,10,EagleEye Games,EagleEye Games,341,341,Idler;Clicker;Relaxing;Economy;Automation;Colorful;Cartoony;Point & Click;Score Attack;Casual,100-999,False,Clicker Clicker Clicker,2024-11-04,299,124,61.0,615955;560542;1654;4695;255534;4305;4195
+3226210,"0 .. 20,000",0,0,Xtonomous,Xtonomous,226,226,,100-999,False,Skeleseller,2026-03-17,499,445,91.0,4234;91114;1084988;599;597;615955;122
+3901850,"20,000 .. 50,000",340,5,CenterPoint Gaming,CenterPoint Gaming,14568,14568,Desktop Companion;Cute;Idler;Typing;Relaxing;Casual;Cozy;Pixel Graphics;Co-op;Multiplayer,100-999,False,Desktop Duck,2026-10-29,499,453,98.0,1320952;4726;615955;1674;1654;597;97376
+3343570,"0 .. 20,000",6,0,Code Sword,Half Slice Studio,0,0,Casual;Simulation;Arcade;Clicker;Idler;2D;Colorful;Top-Down;Indie;Crafting,lt100,False,Shape Sweeper,2025-05-23,99,0,,597;599;1773;560542;615955;3871;4305
+5172870,"0 .. 20,000",0,0,Verex Games,Verex Games,0,0,,lt100,False,Bomb Them Ores,2026-11-18,699,0,,1773;560542;19;5363;5981;9;492
+3700450,"0 .. 20,000",0,0,Lootimals,Lootimals,0,0,,lt100,False,Lootimals,2025-06-16,0,40,40.0,597;1773;560542;916648;615955;3871;4195
+4879900,"0 .. 20,000",0,0,Tadeo Interactive,Tadeo Interactive,0,0,,lt100,False,Grimsorrow Academy,2026-11-24,799,15,100.0,493;615955;560542;9;122;3871;1667
+5389640,"0 .. 20,000",3,0,Alexander Schlegel,Alexander Schlegel,0,0,Casual;Simulation;Strategy;Job Simulator;Idler;Incremental;2D;Pixel Graphics;Comedy;Capitalism,lt100,False,Quota: Hit Your Number,2026-11-09,399,0,,597;599;9;35079;615955;560542;3871
+3775360,"0 .. 20,000",0,0,Mojkaw,Mojkaw,0,0,,lt100,False,Stolen Legacy Rise of The Fallen,2025-06-19,299,0,,597;599;560542;615955;6378;21006;4695
+4203600,"0 .. 20,000",0,0,Papersoul Games,Papersoul Games,0,0,,lt100,False,Lofi Neko Girl: Idle Companion,2026-01-21,199,14,64.0,615955;560542;889937;1320952;10235;4182;3871
+4186290,"0 .. 20,000",0,0,所以然,所以然,0,0,,lt100,False,Idle Desktop  Marbles,2026-03-02,299,0,,597;615955;9;560542;1698;3968;3871
+5062970,"0 .. 20,000",0,0,Meitei Games,Meitei Games,0,0,,lt100,False,Incremental Pachinko Heaven,2026-11-24,499,21,95.0,597;560542;8945;3871;16250;3964;3968
+5176180,"0 .. 20,000",0,0,Lysemin,Lysemin,0,0,,lt100,False,RealmSim,2026-10-06,199,19,94.0,599;26921;5300;9;3810;9592;492
+2875090,"0 .. 20,000",69,26,okyakusama, okyakusama,0,0,Action RPG;Idler;Loot;RPG;Hack and Slash;Combat;Strategy;Magic;2D Platformer;2D,lt100,False,Idle Fairy Fantasy,2024-03-22,399,88,69.0,4231;615955;4236;122;1646;3993;9
+5129430,"0 .. 20,000",0,0,Lanier Labs LLC,Lanier Labs LLC,0,0,,lt100,False,Arcanum Idle,2026-10-10,999,0,,615955;599;560542;1698;3871;7250;597
+3927630,"0 .. 20,000",0,0,从零通关,从零通关,0,0,,lt100,False,魔姬征服者  Twelve Succubus,2025-08-30,299,0,,122;4325;3871;6650;615955;3964;4434
+4542060,"0 .. 20,000",0,0,GridForge_Labs,GridForge_Labs,0,0,,lt100,False,Evergarden,2026-07-09,399,18,22.0,615955;255534;597;1654;220585;3964;5851
+3101350,"0 .. 20,000",4,1,Performance Artist,Performance Artist,0,0,Action;Adventure;RPG;Clicker;Casual;Simulation;Memes;Story Rich;Family Friendly;2D,lt100,False,Hamster Bomba,2024-08-02,99,0,,19;21;122;560542;597;599;10397
+5387210,"0 .. 20,000",1,0,Kaifold Games,Tiizy,0,0,Idler;Casual;Simulation;Incremental;Indie;Automation;2D;Relaxing;Resource Management;Singleplayer,lt100,False,Clapitalism,2026-10-23,599,0,,615955;597;599;560542;255534;492;3871
+3519130,"0 .. 20,000",0,0,HasADash Studio,HasADash Studio,0,0,,lt100,False,A Bad Clicker,2025-03-04,0,54,61.0,597;560542;615955;4182;10235;16689;3871
+2286200,"0 .. 20,000",3,1,STuNT,STuNT,0,0,Simulation;Puzzle;Idler;2D;Colorful;Dark;Indie;Casual;Singleplayer,lt100,False,Disgusting Puzzle 2,2023-02-01,99,0,,599;1664;615955;3871;4305;4342;492
+2424830,"0 .. 20,000",16,7,LZGG,LZGG,0,0,Simulation;Sports;Strategy;Word Game;Idler;Clicker;Minimalist;Management;Indie;Casual,lt100,False,BAMG2023,2023-06-09,99,0,,599;701;9;24003;615955;560542;4094
+2460350,"0 .. 20,000",0,0,Common Opera,Common Opera,0,0,,lt100,False,Brave Mouse Cartographer Trilogy,2024-07-20,0,10,80.0,597;8253;1654;4166;599;3834;15045
+3877400,"0 .. 20,000",0,0,Vera Polyachenko,Vera Polyachenko,0,0,,lt100,False,Contingence,2025-08-28,99,0,,597;1684;21;5673;7926;3799;5613
+2923610,"0 .. 20,000",0,0,Robo-Human Studios,Robo-Human Studios,0,0,,lt100,False,Planet Keeper Program,2026-04-22,599,0,,615955;597;4004;3964;9;599;1755
+1717580,"0 .. 20,000",14,3,VLADIMIR GUSSAKOV,H.Studio,0,0,Horror;Atmospheric;Dark;Drama;Philosophical;Story Rich;Action;Realistic;Blood;Mystery,lt100,False,Remorse,2024-12-02,199,26,80.0,1667;4166;4342;15277;1742;19;4175
+2879520,"0 .. 20,000",2,1,Shoot The Barrel,Shoot The Barrel,0,0,Early Access;Boomer Shooter;Hero Shooter;Outbreak Sim;3D Platformer;Action RTS;Idler;Puzzle;Survival;PvE,lt100,False,Shoot The Barrel - BING BANG BOOM,2024-03-26,1499,0,,493;1023537;620519;1100686;5395;1723;615955
+5545400,"0 .. 20,000",0,0,Recoil Mojo,Mojo Games,0,0,,lt100,False,Auction House 2,2026-11-19,499,0,,615955;560542;9;91114;255534;1702;597
+3332400,"0 .. 20,000",3,0,MelonStudios,MelonStudios,0,0,Casual;Simulation;Idler;2D;Pixel Graphics;Singleplayer;Indie,lt100,False,Molo's Revenge,2024-11-26,199,0,,597;599;615955;3871;3964;4182;492
+4021110,"0 .. 20,000",0,0,Denis Zholob,Denis Zholob,0,0,,lt100,False,Factory Time,2026-12-11,999,47,61.0,615955;560542;255534;1702;4695;5981;8122
+4950720,"0 .. 20,000",14,2,Kaan Kaplan,OrcCamp Studio,0,0,Casual;Strategy;Incremental;Idler;2D;Hand-drawn;Minimalist;Pixel Graphics;Colorful;Cute,lt100,False,Kill The Frog,2026-11-01,99,16,87.0,597;9;560542;615955;3871;6815;4094
+4821530,"0 .. 20,000",0,0,Technolithic Softworks,Technolithic Softworks,0,0,,lt100,False,Bjois,2026-08-10,799,0,,597;599;3964;5300;5652;615955;6691
+4749950,"0 .. 20,000",0,0,Neko Machine,Neko Machine,0,0,,lt100,False,Flashbang: Desktop Idle,2026-07-22,99,0,,597;1698;1773;615955;3798;560542;3871
+5240380,"0 .. 20,000",0,0,Redcontroller Interactive,Redcontroller Interactive,0,0,,lt100,False,Pore Panic,2026-10-05,599,0,,597;9;1773;560542;615955;3871;1654
+4441720,"0 .. 20,000",0,0,ShapeBlast,ShapeBlast,0,0,,lt100,True,ShapeBlast,2026-03-09,299,0,,597;4182;3871;615955;3834;1654;4166
+3820630,"0 .. 20,000",0,0,Erochin,Erochin,0,0,,lt100,False,Soluna's Mood,2025-08-20,0,56,87.0,1320952;615955;4726;1654;97376;597;4747
+3985980,"0 .. 20,000",0,0,Solid Illusion,Solid Illusion,0,0,,lt100,False,StudyHub,2026-04-20,0,0,,16689;615955;87;597;1036;599;4747
+3882270,"0 .. 20,000",0,0,9.9 studio,9.9 studio,0,0,,lt100,False,idel world,2026-06-15,199,0,,9;599;615955;4598;3871;8945;4182
+4595030,"0 .. 20,000",0,0,Team Haco,Team Haco,0,0,,lt100,False,Typing Idler,2026-05-18,199,0,,597;615955;560542;1674;4182;3871;5350
+5388140,"0 .. 20,000",0,0,Morikatron,Morikatron,0,0,,lt100,False,Neko ga Kita: Here Comes the Cat,2026-10-28,899,0,,17894;916648;5652;615955;597;9626;599
+2691010,"0 .. 20,000",24,4,Olympus,Olympus,0,0,Strategy;Simulation;2D;Idler;Automation;Pixel Graphics;Top-Down;Building;Singleplayer;Indie,lt100,False,Assembly Line 2 Mobile Version,2023-11-30,199,33,81.0,9;599;3871;615955;255534;3964;4791
+3752880,"0 .. 20,000",0,0,JPG,JPG,0,0,,lt100,False,Shipwrecked: A Quick Automation,2025-07-17,199,0,,597;9;4328;3810;3834;492;615955
+3650320,"0 .. 20,000",0,0,myownyose,myownyose,0,0,,lt100,False,Another Game About Clicking,2025-07-11,399,11,36.0,560542;615955;1738;12472;30358;15564;255534
+4678280,"0 .. 20,000",0,0,WANG ,WANG,0,0,,,True,Slime TD,2026-05-21,299,0,,4885;9;615955;597;3959;1645;1676
+4699890,"0 .. 20,000",0,0,yo mee games,yo mee games,0,0,,,True,7 DEADLY DEMONS,2026-06-04,666,0,,597;560542;4236;1773;3964;122;9
+2552110,"0 .. 20,000",0,0,Dragon Water Games,Dragon Water Games,0,0,,,True,LurkDarts,2026-09-29,699,0,,597;4166;1738;599;1773;7178;615955
+5357170,"0 .. 20,000",0,0,BixelTechCode,BixelTechCode,0,0,,,True,We Are The Horde,2026-12-04,799,0,,9;1100686;597;615955;560542;3871;492
+2588500,"0 .. 20,000",18,23,DIG Games,DIG Games,0,0,RPG;Casual;Auto Battler;Dungeon Crawler;Idler;Colorful;Pixel Graphics;Crafting;Fantasy;Relaxing,,True,Autocraft,2023-09-19,299,0,,122;597;1084988;1720;615955;4305;3964
+3548220,"0 .. 20,000",0,0,khunchanoom,khunchanoom,0,0,,,True,CursorLublub,2025-03-17,499,0,,597;1716;615955;4726;3871;4562;1751
+4435360,"0 .. 20,000",0,0,CROCFISH,CROCFISH,0,0,,,True,Water Droplet Simulator,2026-09-30,599,0,,1654;97376;9204;615955;9157;3834;15045
+4761300,"0 .. 20,000",0,0,KBINDIE,KBINDIE,0,0,,,True,Saw Rush,2026-06-29,199,0,,4182;615955;5652;5154;597;19;5981
+3507070,"0 .. 20,000",0,0,AGS GAMES,AGS GAMES,0,0,,,True,Lost Kingdom: Idle War,2025-06-01,499,0,,19;21;122;4231;1625;17305;615955
+3900250,"0 .. 20,000",0,0,Panda Blade Software,Panda Blade Software,0,0,,,True,Little Lures,2025-11-04,499,0,,615955;560542;255534;15564;1320952;12472;10235
+2070160,"0 .. 20,000",1,0,"Gavin Rector, ROSSCO Games",ROSSCO Games,0,0,Idler;Clicker;Collectathon;Creature Collector;Sandbox;Education;Life Sim;Character Customization;Software;3D,,True,Sock Pets,2024-10-13,199,0,,615955;560542;5652;916648;3810;1036;10235
+2335780,"0 .. 20,000",0,0,Fabio Cecchini,Fabio Cecchini,0,0,,,True,Fight For Your Resurrection,2023-04-05,599,0,,21978;1773;6691;6506;615955;1084988;701
+3257160,"0 .. 20,000",0,0,Fire Toast,Fire Toast,0,0,,,True,The Stare,2025-07-25,499,0,,4342;769306;1721;9541;3834;13070;615955
+2622200,"0 .. 20,000",0,0,acrilly,acrilly,0,0,Casual;Simulation;Funny;Comedy;First-Person;Relaxing;Story Rich;Point & Click;3D;Idler,,True,Staring Contest,2023-10-27,499,0,,597;599;4136;1719;3839;1654;1742
+4020000,"0 .. 20,000",0,0,Vision Party,Vision Party,0,0,,,True,Nano Flat Owner,2026-05-05,699,0,,1643;597;3810;1654;4726;599;4845
+4496250,"0 .. 20,000",0,0,CropChampion,CropChampion,0,0,,,True,CropChampion,2026-04-02,999,0,,1084988;597;9;122;17305;615955;7332
+4846620,"0 .. 20,000",0,0,Jarxdev,Jarxdev,0,0,,,True,House Music Incremental,2026-10-16,299,0,,560542;599;615955;597;1621;3964;3871
+5434890,"0 .. 20,000",0,1,Yurii Nikshych,TheGamesFortress,21,21,Casual;Strategy;Idler;City Builder;Building;Colony Sim;RTS;Strategy RPG;3D;Cartoony,,True,Zombies Idle Defense Tycoon,2026-12-06,499,0,,597;9;615955;4328;1643;220585;1676
+5114890,"0 .. 20,000",0,0,Shinum,Shinum,0,0,,,True,Deep Core Protocol,2026-09-03,499,0,,560542;615955;599;5981;597;255534;8945
+4222800,"0 .. 20,000",0,0,Seedborne,Seedborne,0,0,,,True,FloraLumina,2026-01-01,399,0,,615955;97376;597;6815;16689;87918;492
+5039030,"0 .. 20,000",0,0,Nytala Games,Nytala Games,0,0,,,True,Wheel Be Fine,2026-11-16,799,0,,615955;560542;4726;97376;597;1654;9626
+3681160,"0 .. 20,000",0,0,ZHAOZHAO,ZHAOZHAO,0,0,,,True,Desktop Slot,2025-05-08,99,0,,597;3871;4136;1698;560542;4195;4726
+4646350,"0 .. 20,000",0,0,RoRoKaii Works,RoRoKaii Works,0,0,,,True,Nooodles: Brutalism Edition,2026-10-28,399,0,,560542;615955;3871;1654;597;4094;1643
+4949030,"0 .. 20,000",0,0,WaveyGaming Productions,WaveyGaming Productions,0,0,,,True,OurClicker,2026-08-11,359,0,,597;615955;560542;4695;1698;255534;4845
+4123450,"0 .. 20,000",0,0,Act Plus Studio,Act Plus Studio,0,0,,,True,KABOOM Farm,2026-10-09,999,0,,916648;5652;5300;10235;4136;4726;615955
+4879340,"0 .. 20,000",0,0,FOXZ,FOXZ,0,0,,,True,Faintlight Traveler : Whisper,2026-10-28,599,0,,21;122;1320952;3964;4106;4726;615955
+5277850,"0 .. 20,000",0,0,W1MPIK & Argos Games,Ola Games,0,0,,,True,The Motel,2026-11-06,699,0,,3834;615955;597;5900;19;3871;4191
+4949260,"0 .. 20,000",0,0,Meketa,Meketa,0,0,,,True,Silk Road Defenders,2026-10-29,399,0,,19;597;21;9;4736;4158;1084988
+5314070,"0 .. 20,000",0,0,DNA ARMY GAMING,DNA ARMY GAMING,0,0,,,True,CHAMBER 13,2026-10-02,499,0,,560542;599;615955;255534;597;3810;492

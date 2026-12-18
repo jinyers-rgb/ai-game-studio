@@ -32,3 +32,4 @@
 ## Reddit 수집 가능성 (2026-12-18 조사, 상세: projects/001-market-research/research/reddit-access-feasibility.md)
 - 비인증 .json은 Reddit이 2026-05경 정책으로 차단(2차 보도). 우회 금지. 공식 API는 승인제+상업 이용은 계약 필요(2차 자료, 원문 미확인) → 우리 용도는 비상업 티어 해당 불확실. 추천: Reddit 없이 Steam 리뷰·포스트모템 + 대표의 소량 수동 열람으로 보완, 한계 명시. 약관 해석·신청은 대표 결정.
 - (2026-12-18 갱신) 대표가 steam store/steamspy/reddit 허용. 수집 경로: 스토어 `search/results/?tags=ID&category1=998&sort_by=Released_DESC&infinite=1&count=100` JSON 동작; appreviews는 302로 불가; SteamSpy tag/genre는 빈 응답, appdetails만 동작(소유자 대부분 0..20,000 구간); reddit 403은 우회 금지. 요청 1.2초+ 간격. 스크립트: projects/001-market-research/research/data/scripts/. tabulate 미설치(to_markdown 불가).
+- (2026-12-18 전체수집) 스토어 검색 `start`는 25 단위 내림 -> 연도 경계는 25건 페이지 이분 탐색+경계 페이지 직접 집계. 교집합 tags=A,B 동작. Clicker/Factory Building/Survivors-like 태그 없음(Bullet Heaven 723991, Automation 255534 사용). SteamSpy appdetails에 developer/publisher 있음. 호출 예상은 보수적으로 2배 잡고 초과 전 보고할 것. 상세: research/data/collection-report.md
