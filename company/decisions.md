@@ -31,7 +31,7 @@
   - 목표 지역
   - 수익 모델
   - 엔진, 최종 장르
-- 관련 문서: `projects/001-market-research/brief-v2-mobile.md` (지시서 v2 초안, 대표 확인 대기)
+- 관련 문서: `projects/001-market-research/brief-v2-mobile.md` (지시서 v2, 2026-12-18 대표 승인)
 
 ## D-005 · 첫 프로젝트 운영 전제: AI 에셋 제한, 주 10시간, 검증 경험 우선
 

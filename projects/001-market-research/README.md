@@ -1,6 +1,6 @@
 # Project 001 · 인디게임 시장조사 및 유망 장르 발굴
 
-- 상태: **조사 기준을 모바일로 변경(D-006), 지시서 v2 초안 대표 확인 대기** (`brief-v2-mobile.md`). Steam PC 조사(00~08)는 참고본으로 보존.
+- 상태: **조사 기준을 모바일로 변경(D-006), 지시서 v2 대표 승인, 도구 확인·모바일 조사 계획 수립 중** (`brief-v2-mobile.md`). Steam PC 조사(00~08)는 참고본으로 보존.
 - 업무 책임자: 게임 기획자(`game-designer`) · 독립 기술 검토자: 개발팀장(`technical-lead`) · 조율: Main Claude
 - 지시일: 2026-12-18
 - 범위: 시장조사와 유망 장르 발굴까지. 최종 장르·콘셉트·엔진·플랫폼 확정 및 개발 착수는 대표 승인 사항.
@@ -15,6 +15,7 @@
 | 2026-12-18 | Phase 3 종합 평가·추천, 개발팀장 2/2 검토, 최종 수정 | `05`, `06`, `00`, `review-round2-technical-lead.md` |
 | 2026-12-18 | 대표 결정 D-005 (AI 에셋 제한, 주 10시간, 검증 경험 우선), 외부 검수용 통합본 작성 | `08-final-report-for-review.md`, `company/decisions.md` |
 | 2026-12-18 | 대표 결정 D-006: 조사 기준을 모바일로 변경, Steam은 참고. 지시서 v2 초안 작성 | `brief-v2-mobile.md` |
+| 2026-12-18 | 지시서 v2 대표 승인, 도구 확인·조사 계획 위임 | `research/tool-check-mobile-*.md`, `research-plan-mobile.md` |
 
 ---
 
