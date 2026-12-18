@@ -16,6 +16,11 @@
 - WebSearch 4회, WebFetch 2회 사용(성공: developer.apple.com, 실패: gamedevreports.substack.com ENOTFOUND).
 - 계획 핵심: 모바일은 Steam 같은 공개 판매 지표가 없어 "Apple 평점 수 분포(수요 대리) + 무료 업계 리포트(업체 간 충돌 병기) + 정책·사례"로 설계. 장르 후보 17개(필수 10 + 모바일 제안 7), Steam 9개와 대응표, 루브릭 하위 지표 M1~M7.
 
+### 후속(v1.0 확정, 같은 날)
+- 개발팀장 `tool-check-mobile-technical-lead.md` 반영해 `research-plan-mobile.md`를 v1.0으로 갱신. 호스트명 정정(rss.marketingtools.apple.com), 정량/서술 구분, 허용 전/후 단계, Google Play 자동수집 기본 제외, 호출 상한 2,000, 결정 요청 11개로 병합, 의견 차이 12장 병기. 추가 WebSearch 0회.
+- 개발팀장 질문 1(국가 수)=결정 1로, 질문 2(Android 정량 없이 진행)=결정 2로 이관. 기획자 답: 3개국(미국·한국·일본), Android는 "가능, 단 Android 결론 없음 표기".
+- 교훈: 호스트명은 시험 전에 공식 피드 URL로 확인할 것(오기 사례). 약관은 양쪽 모두 원문 미열람이라 대표 승인 항목으로 분리.
+
 ## 3. 의사결정과 근거
 | 결정 | 근거 | 성격 |
 |---|---|---|

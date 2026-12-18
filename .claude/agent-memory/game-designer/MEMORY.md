@@ -21,7 +21,7 @@
 - 추가 집계 R1~R8 수령 완료(additional-tables.md). 4주 후 재수집(R3, 2027-01-15 이후)·AI 공개 필드(R3-b)·R5 203건 보강은 미수행(대표 승인 대기). "2026 급증 = 실제 vs 소급"은 결론 보류.
 - 상세 데이터 해석 교훈: [p001-data-lessons.md](p001-data-lessons.md). 도구 제약: [research-tools-p001.md](research-tools-p001.md). 제1회 운영 회의: [meeting-01-first-ops.md](meeting-01-first-ops.md).
 
-- **v2 모바일(D-006, 2026-12-18)**: 조사 기준이 모바일로 변경, Steam 00~08은 참고본(수정 금지), 산출물 m00~m07. 계획 초안 v0.9 = `research-plan-mobile.md`, 도구 점검 = `research/tool-check-mobile-game-designer.md`. 개발팀장 접근 확인 대기 → v1.0 확정 → 대표 승인(결정 8개, 계획 10장). 차단: itunes/apps.apple/play.google/support.google/appmagic/sensortower/mobileindex/pocketgamer/mobilegamer/kocca/gamedevreports.substack. 가능: developer.apple.com, WebSearch. 모바일 교훈: 다운로드·매출은 업체 추정뿐(Sensor Tower vs AppMagic 2025 방향 충돌) → 병기, 평점 수는 대리지표.
+- **v2 모바일(D-006, 2026-12-18)**: 조사 기준이 모바일로 변경, Steam 00~08은 참고본(수정 금지), 산출물 m00~m07. 계획 **v1.0(개발팀장 확인 반영, 대표 승인 대기, 결정 11개, 의견 차이 12장)** = `research-plan-mobile.md`. 차트 호스트는 rss.marketingtools.apple.com, 호출 상한 2,000, Google Play 자동수집 기본 제외, 약관 전부 미확인. (이전 표기: v0.9), 도구 점검 = `research/tool-check-mobile-game-designer.md`. 개발팀장 접근 확인 대기 → v1.0 확정 → 대표 승인(결정 8개, 계획 10장). 차단: itunes/apps.apple/play.google/support.google/appmagic/sensortower/mobileindex/pocketgamer/mobilegamer/kocca/gamedevreports.substack. 가능: developer.apple.com, WebSearch. 모바일 교훈: 다운로드·매출은 업체 추정뿐(Sensor Tower vs AppMagic 2025 방향 충돌) → 병기, 평점 수는 대리지표.
 
 ## 교훈 / 반복하지 말 것
 - 대표 시간은 "입력값"만이 아니라 **승인 게이트 설계 항목**이다.
