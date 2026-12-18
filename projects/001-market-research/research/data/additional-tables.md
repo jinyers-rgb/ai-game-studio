@@ -935,3 +935,43 @@ L3 가설: 좁은(교집합) 태그일수록 ≥100 비율이 높게 나온다. 
 ## R3-b. AI 사용 공개 필드의 raw 캐시 존재 여부 (호출 0)
 
 확인: `raw/store_<appid>.json`(Steam appdetails 85건)의 최상위 키 전체를 집계했고 `content_descriptors.notes`(25건 비어 있지 않음)·`legal_notice`(19건)를 검색했다. 키 목록에 AI 사용 공개 관련 필드는 **없다**(`type, name, steam_appid, required_age, is_free, detailed_description, about_the_game, short_description, supported_languages, header_image, ... , content_descriptors, ratings, demos, legal_notice, metacritic` 등). notes·legal_notice에서 AI 공개 문구는 발견되지 않았다. SteamSpy appdetails(1,986건)에는 해당 필드가 없다(키 확인: appid, name, developer, publisher, score_rank, positive, negative, userscore, owners, average/median 플레이타임, price, ccu, languages, genre, tags 등). 따라서 [사실] **캐시된 두 API 응답으로는 AI 공개 정보를 읽을 수 없다.** AI 공개는 스토어 페이지 HTML에 표시되는 것으로 알려져 있으나(2차 정보), 이 환경에서 스토어 페이지 HTML을 가져오는 것이 허용·동작하는지는 미확인이며 확인에는 호출이 필요하다(필요 호출 수: 가능 여부 확인 1~2회 + 표본). 대표 결정(R3-b) 대기이므로 실행하지 않았다.
+
+## R4-b. D·E 후보 질의 재추출: 리뷰 ≥1,000 전수와 개발사·퍼블리셔 (호출 0, 2026-12-18 개발팀장 2/2회차)
+
+출처: `list_g05_management_x_cozy.csv`, `list_g06_detective_x_mystery.csv`, `list_g07_narrative.csv`(출시 2023-01-01~2026-12-18, appid 중복 제거) 중 리뷰 표기 ≥1,000 **전수**(표본 아님). 개발사·퍼블리셔는 `raw/spy_<appid>.json`과 `sample_*.csv`의 기존 캐시에서만 읽었다. 캐시에 없는 게임은 **'미확인'**이며 추정으로 채우지 않았다. tier 규칙은 R4와 동일(`major_publishers.json`, 자체 배급=개발사·퍼블리셔 이름 동일). 전체 행: `r4b_ge1000_full_DE.csv`. 스크립트는 이 절 작성 시 1회성 실행(스크래치)이며 입력은 캐시뿐이다.
+
+| 질의 | 목록 n(2023~) | ≥1,000 전수 | 캐시 있음(확인) | 자체 배급 | 외부 퍼블리셔 | 중견 인디 | 비인디 | 미확인 | 확인분 중 자체 배급 비율 |
+|---|---|---|---|---|---|---|---|---|---|
+| D: Management∩Cozy (≥1,000) | 742 | 49 | 17 | 6 | 8 | 3 | 0 | 32 | 6/17 = 35% |
+| E1: Detective∩Mystery (≥1,000) | 1,468 | 66 | 32 | 14 | 14 | 2 | 2 | 34 | 14/32 = 44% |
+| E2: Narrative (≥1,000) | 949 | 61 | 34 | 9 | 19 | 6 | 0 | 27 | 9/34 = 26% |
+
+- E1과 E2의 ≥1,000 중복은 7건이다. 합집합 120건.
+- **해석 한계 [사실-산술]**: 확인된 비율의 분모가 D 17건/E1 32건/E2 34건뿐이고 D는 전수의 65%(32/49)가 미확인이다. 캐시는 R4 30건 표본과 일부 선택 호출의 부산물이라 **확인된 행이 무작위 부분집합이라는 보장이 없다**(리뷰 수 상위가 우선 호출되었을 수 있음 [가설]). 따라서 D·E의 S3(자체 배급 비율) 점수에 이 값을 대입하는 것은 권장하지 않는다.
+- **사실에 가까운 신호**: Narrative는 확인분에서 외부·중견 퍼블리셔 25/34(74%), 자체 배급 9/34(26%)로 기존 R4(자체 배급 7/30)와 같은 방향이다. Detective∩Mystery는 확인분에서 자체 배급 14/32(44%)로 기존 Detective 대리 질의(50%)와 유사하다. Management∩Cozy는 확인분 6/17(35%)로 Cozy 대리(60%)보다 낮게 나왔으나 n이 작아 구간 폭이 넓다(±약 23%p).
+- **캐시 누락 보강에 필요한 호출 수(실행하지 않음)**: SteamSpy appdetails 1건=1호출. D 32 + E1 34 + E2 27 = 93호출, E1·E2 중복 제거 시 90호출 (D까지 포함한 고유 appid 수). 1.2초 간격 약 1.8분. 대표 승인 대기.
+
+### 확인된 행(캐시 있음) — Management∩Cozy 전수 중 확인분
+
+| 게임 | 출시 | 리뷰 | 긍정% | 개발사 | 퍼블리셔 | 구분 |
+|---|---|---|---|---|---|---|
+| Minami Lane | 2024-02-28 | 4,556 | 97 | Blibloop, Doot | Doot Tiny Games, Wholesome Games Presents | 외부 퍼블리셔 |
+| Wanderstop | 2025-03-11 | 2,457 | 92 | Ivy Road | Annapurna Interactive | 중견 인디 퍼블리셔(목록) |
+| Good Pizza, Great Pizza - Cozy Cooking Simulator | 2023-01-06 | 2,425 | 85 | TapBlaze | TapBlaze | 자체 배급 |
+| Hozy | 2026-03-30 | 2,238 | 79 | Come On Studio | tinyBuild | 중견 인디 퍼블리셔(목록) |
+| Echoes of the Plum Grove | 2024-04-29 | 1,965 | 89 | Unwound Games | indie.io | 외부 퍼블리셔 |
+| KuloNiku: Bowl Up! | 2026-04-07 | 1,838 | 96 | Gambir Studio | Raw Fury | 중견 인디 퍼블리셔(목록) |
+| Leafy Corner | 2026-07-30 | 1,817 | 96 | Fireline Games | Fireline Games | 자체 배급 |
+| Outpath | 2023-10-16 | 1,701 | 93 | David Moralejo Sánchez | GrabTheGames, UpgradePoint | 외부 퍼블리셔 |
+| Dwarf Eats Mountain | 2026-05-18 | 1,447 | 82 | Green Wizard | Green Wizard | 자체 배급 |
+| Galaxy Burger | 2024-08-23 | 1,385 | 96 | Galactic Workshop | Galactic Workshop | 자체 배급 |
+| Tavern Manager Simulator 🍻 | 2024-08-13 | 1,346 | 89 | One More Time | One More Time,  Polnoch | 외부 퍼블리셔 |
+| Ship, Inc. | 2025-06-23 | 1,182 | 83 | Rogue Duck Interactive | Rogue Duck Interactive, Gamersky Games | 외부 퍼블리셔 |
+| Farm & Feast | 2026-11-11 | 1,149 | 93 | dummy dino | dummy dino, Gamersky Games | 외부 퍼블리셔 |
+| Sludgineers | 2026-08-25 | 1,146 | 91 | Snickerdoodle Games, Funk Games | Funk Games, Gamersky Games | 외부 퍼블리셔 |
+| Deleted Wiki: Clean Up the Lost Files | 2026-09-30 | 1,054 | 97 | Clique Games | Clique Games, Shared Games | 외부 퍼블리셔 |
+| Tiny Terraces | 2025-07-31 | 1,048 | 92 | VuVuu | VuVuu | 자체 배급 |
+| Brick by Brick: Tidy Up the Small Town! | 2026-10-15 | 1,037 | 88 | PaperPixel Games | PaperPixel Games | 자체 배급 |
+
+- E1·E2의 확인된 행 전체는 `r4b_ge1000_full_DE.csv` 참조.
+
