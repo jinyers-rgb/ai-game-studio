@@ -18,7 +18,7 @@
 - 다음 예정(대표 지시 후): 후보 카드 양식 + 선정 기준표 → 개발팀장 검토 → 후보 3개 시장 조사.
 - 상세: [meeting-01-first-ops.md](meeting-01-first-ops.md)
 
-- Project 001(시장조사): 계획 v1.0 승인됨(D-003, 호스트 허용 (가)=store.steampowered.com/steamspy.com/www.reddit.com). 호스트는 대표가 환경 설정에서 열어야 함, 미개방 상태. Phase 1a(검색 기반) 완료: research/phase1a-*.md, data-request-for-technical-lead.md, 07-sources.md. 모든 수치 [인용-미검증]. 다음: 호스트 개방 → 개발팀장 수집(Main Claude 중계) → 원문 검증. 상세: [research-tools-p001.md](research-tools-p001.md)
+- Project 001(시장조사): 계획 v1.0 승인됨(D-003, 호스트 허용 (가)=store.steampowered.com/steamspy.com/www.reddit.com). 호스트는 대표가 환경 설정에서 열어야 함, 미개방 상태. Phase 1a(검색 기반) 완료: research/phase1a-*.md, data-request-for-technical-lead.md, 07-sources.md. 모든 수치 [인용-미검증]. 다음: 호스트 개방 → 개발팀장 수집(Main Claude 중계) → 원문 검증. 시범 수집(개발팀장: 덱빌딩·VN) 완료 → 전체 수집 사양 `research/data-spec-final.md` 작성(초안 data-request 대체). Steam 검색 JSON으로 태그별 목록 가능, appreviews 본문·SteamSpy tag/genre 불가, Reddit 403(우회 금지, 대표 결정 대기). 개발팀장 Bash는 Steam/SteamSpy 열림, 내 WebFetch는 여전히 store.steampowered.com ENOTFOUND. 상세: [research-tools-p001.md](research-tools-p001.md)
 
 ## 교훈 / 반복하지 말 것
 - 대표 시간은 "입력값"만이 아니라 **승인 게이트 설계 항목**이다 (1차 의견에서 누락, 개발팀장이 보완).
