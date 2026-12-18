@@ -13,3 +13,6 @@ secrets/
 # OS / editor
 .DS_Store
 Thumbs.db
+
+# Project 001 research: raw API responses (re-collectable, ~20MB+ per 2 genres)
+projects/001-market-research/research/data/raw/
