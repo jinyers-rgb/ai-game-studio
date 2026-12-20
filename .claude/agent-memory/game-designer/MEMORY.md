@@ -23,7 +23,11 @@
 
 - **v2 모바일(D-006, 2026-12-18)**: 조사 기준이 모바일로 변경, Steam 00~08은 참고본(수정 금지), 산출물 m00~m07. 계획 **v1.0(개발팀장 확인 반영, 대표 승인 대기, 결정 11개, 의견 차이 12장)** = `research-plan-mobile.md`. 차트 호스트는 rss.marketingtools.apple.com, 호출 상한 2,000, Google Play 자동수집 기본 제외, 약관 전부 미확인. (이전 표기: v0.9), 도구 점검 = `research/tool-check-mobile-game-designer.md`. 개발팀장 접근 확인 대기 → v1.0 확정 → 대표 승인(결정 8개, 계획 10장). 차단: itunes/apps.apple/play.google/support.google/appmagic/sensortower/mobileindex/pocketgamer/mobilegamer/kocca/gamedevreports.substack. 가능: developer.apple.com, WebSearch. 모바일 교훈: 다운로드·매출은 업체 추정뿐(Sensor Tower vs AppMagic 2025 방향 충돌) → 병기, 평점 수는 대리지표.
 
+- **D-007(2026-12-20) 모바일 계획 v1.0 승인 + 결정 11건 추천대로**: 3개국(US·KR·JP), Android 정량 없음, 호스트 7곳(itunes, rss.marketingtools, play, sensortower, appmagic, kocca, support.google), 호출 상한 2,000, 수익 모델 3개, 모바일 단독, 후보 17→6~8.
+- **단계 1 완료(2026-12-20)**: 산출물 `research/mobile-stage1-{store-policy,market-overview,framework}.md`, 로그 `work-logs/game-designer/2026-12-20-mobile-stage1.md`. **7개 호스트는 이 세션에서 전부 차단(ENOTFOUND)**이었고 developer.apple.com·developer.android.com만 열림. 업체 수치는 전부 [미검증 2차]. 장르 17개 키워드 규칙·검수 기준(정밀도 80%)은 framework 3장, 개발팀장 단계 2 소량 검증 후 수정 예정. 13 하이브리드 캐주얼은 정량 분류 불가(서술 전용). 상세: [mobile-stage1-notes.md](mobile-stage1-notes.md).
+
 ## 교훈 / 반복하지 말 것
+- 공식 페이지가 열리면 검색 요약보다 원문 우선(루트박스 등급 9+ vs 요약 16+ 사례). 검색 질의에 미확인 수치를 넣지 않는다.
 - 대표 시간은 "입력값"만이 아니라 **승인 게이트 설계 항목**이다.
 - 후보 선정 기준에 발견 가능성(타깃·도달)을 넣는다. 만드는 쪽 제약만 보지 않는다.
 - 엔진 평가에서 개발 편의가 플레이 경험을 이기지 않도록 콘셉트 적합도를 탈락 게이트로 둔다.
