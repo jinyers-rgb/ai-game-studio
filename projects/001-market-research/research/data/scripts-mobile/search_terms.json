@@ -1,0 +1,243 @@
+{
+ "_status": "PROVISIONAL seed terms by tech lead for call-count planning. NOT confirmed genre definitions. Game designer fixes keywords/rules; edit this file before stage 3. Do not change after seeing data without logging.",
+ "genres": {
+  "01_story_rpg": {
+   "us": [
+    "story rpg",
+    "narrative rpg"
+   ],
+   "kr": [
+    "스토리 RPG",
+    "서사 RPG"
+   ],
+   "jp": [
+    "ストーリー RPG",
+    "物語 RPG"
+   ]
+  },
+  "02_turn_based_rpg": {
+   "us": [
+    "turn based rpg",
+    "jrpg"
+   ],
+   "kr": [
+    "턴제 RPG",
+    "JRPG"
+   ],
+   "jp": [
+    "ターン制 RPG",
+    "JRPG"
+   ]
+  },
+  "03_deckbuilding_rpg": {
+   "us": [
+    "deckbuilder",
+    "card battle roguelike"
+   ],
+   "kr": [
+    "덱빌딩",
+    "카드 로그라이크"
+   ],
+   "jp": [
+    "デッキ構築",
+    "カード ローグライク"
+   ]
+  },
+  "04_roguelike": {
+   "us": [
+    "roguelike",
+    "roguelite"
+   ],
+   "kr": [
+    "로그라이크",
+    "로그라이트"
+   ],
+   "jp": [
+    "ローグライク",
+    "ローグライト"
+   ]
+  },
+  "05_sim_management": {
+   "us": [
+    "management simulation",
+    "tycoon"
+   ],
+   "kr": [
+    "경영 시뮬레이션",
+    "타이쿤"
+   ],
+   "jp": [
+    "経営 シミュレーション",
+    "タイクーン"
+   ]
+  },
+  "06_mystery_detective": {
+   "us": [
+    "detective mystery",
+    "murder mystery"
+   ],
+   "kr": [
+    "추리 게임",
+    "미스터리 추리"
+   ],
+   "jp": [
+    "推理ゲーム",
+    "ミステリー 謎解き"
+   ]
+  },
+  "07_narrative_adventure": {
+   "us": [
+    "narrative adventure",
+    "story adventure"
+   ],
+   "kr": [
+    "내러티브 어드벤처",
+    "스토리 어드벤처"
+   ],
+   "jp": [
+    "ノベル アドベンチャー",
+    "物語 アドベンチャー"
+   ]
+  },
+  "08_visual_novel": {
+   "us": [
+    "visual novel",
+    "otome"
+   ],
+   "kr": [
+    "비주얼 노벨",
+    "미연시"
+   ],
+   "jp": [
+    "ビジュアルノベル",
+    "乙女ゲーム"
+   ]
+  },
+  "09_puzzle": {
+   "us": [
+    "puzzle",
+    "logic puzzle"
+   ],
+   "kr": [
+    "퍼즐 게임",
+    "논리 퍼즐"
+   ],
+   "jp": [
+    "パズル ゲーム",
+    "ロジック パズル"
+   ]
+  },
+  "10_idle_incremental": {
+   "us": [
+    "idle game",
+    "incremental clicker"
+   ],
+   "kr": [
+    "방치형 게임",
+    "방치형 클리커"
+   ],
+   "jp": [
+    "放置ゲーム",
+    "放置 クリッカー"
+   ]
+  },
+  "11_survivors_like": {
+   "us": [
+    "survivors",
+    "auto shooter"
+   ],
+   "kr": [
+    "서바이벌 로그라이크",
+    "자동 전투 액션"
+   ],
+   "jp": [
+    "サバイバー ローグライク",
+    "自動 戦闘 アクション"
+   ]
+  },
+  "12_merge_sort_puzzle": {
+   "us": [
+    "merge puzzle",
+    "sort puzzle"
+   ],
+   "kr": [
+    "머지 퍼즐",
+    "소트 퍼즐"
+   ],
+   "jp": [
+    "マージ パズル",
+    "ソート パズル"
+   ]
+  },
+  "13_hybrid_casual": {
+   "us": [
+    "hybrid casual",
+    "hyper casual"
+   ],
+   "kr": [
+    "하이브리드 캐주얼",
+    "하이퍼 캐주얼"
+   ],
+   "jp": [
+    "ハイブリッドカジュアル",
+    "ハイパーカジュアル"
+   ]
+  },
+  "14_cozy_life_sim": {
+   "us": [
+    "cozy farm",
+    "life simulation"
+   ],
+   "kr": [
+    "힐링 농장",
+    "라이프 시뮬레이션"
+   ],
+   "jp": [
+    "癒し 農場",
+    "ライフ シミュレーション"
+   ]
+  },
+  "15_tower_defense_autobattler": {
+   "us": [
+    "tower defense",
+    "auto battler"
+   ],
+   "kr": [
+    "타워 디펜스",
+    "오토 배틀러"
+   ],
+   "jp": [
+    "タワーディフェンス",
+    "オートバトラー"
+   ]
+  },
+  "16_interactive_story_text": {
+   "us": [
+    "interactive story",
+    "chat story"
+   ],
+   "kr": [
+    "인터랙티브 스토리",
+    "채팅 스토리"
+   ],
+   "jp": [
+    "インタラクティブ ストーリー",
+    "チャット ストーリー"
+   ]
+  },
+  "17_idle_rpg": {
+   "us": [
+    "idle rpg",
+    "afk rpg"
+   ],
+   "kr": [
+    "방치형 RPG",
+    "AFK RPG"
+   ],
+   "jp": [
+    "放置 RPG",
+    "AFK RPG"
+   ]
+  }
+ }
+}

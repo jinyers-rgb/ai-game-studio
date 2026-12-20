@@ -16,3 +16,7 @@ Thumbs.db
 
 # Project 001 research: raw API responses (re-collectable, ~20MB+ per 2 genres)
 projects/001-market-research/research/data/raw/
+
+# Project 001 v2 mobile: raw API responses/caches/state (incl. temp review text; re-collectable)
+projects/001-market-research/research/data/raw-mobile/
+**/__pycache__/
